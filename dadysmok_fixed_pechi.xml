@@ -1,0 +1,1901 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<yml_catalog date="2026-06-26 01:30">
+<shop>
+<url>https://daddysmoke.com.ua/</url>
+<name>Інтернет-магазин обладнання для відпочинку Daddy Smoke</name>
+<company>DaddySmoke</company>
+<phone>+38(097)0312444</phone>
+<categories>
+<category id="100059">Мангали DS</category>
+<category id="100072">Грилі DS</category>
+<category id="100071">Грилі зі сталі 5 мм</category>
+<category id="100060">Коптильні DS</category>
+<category id="100073">Печі під казан</category>
+<category id="100065">Димогенератори</category>
+<category id="100061">Аксесуари</category>
+<category id="100069">Чаші для вогню</category>
+<category id="100066">Тріска</category></categories>
+<offers>
+<offer id="56" available="true" in_stock="true" selling_type="r">
+<name>Механічний термометр Daddy Smoke </name>
+<vendorCode>30010061</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/termometri-do-koptilen</url>
+<currencyId>UAH</currencyId>
+<categoryId>100061</categoryId>
+<price>180</price>
+<picture>https://daddysmoke.com.ua/image/catalog/%20%D0%BD%D0%BE%D0%B2%D0%B8%D0%B9/1%D0%B2%D0%B8%D0%BC%D1%96%D1%80.png</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;За допомогою механічного термометра ви з легкістю зможете доукомплектувати коптильню та контролювати температуру всередині коптильної шафи не відкриваючи двері та не зупиняючи процес копчення.&lt;/p&gt; &lt;p&gt;В наявності термометри для холодного копчення:&lt;/p&gt; &lt;p&gt;від 0 до 120°C&lt;/p&gt; &lt;p&gt;Для гарячого копчення:&lt;/p&gt; &lt;p&gt;від 50 до 350°C&lt;/p&gt;</description>
+<quantity_in_stock>38</quantity_in_stock>
+<param name="Для холодного копчення">від 0 до 120°C</param>
+<param name="Для гарячого копчення">від 50 до 350°C</param></offer>
+<offer id="57" available="true" in_stock="true" selling_type="r">
+<name>Набір аксесуарів для BBQ Daddy Smoke</name>
+<vendorCode>30030025</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/nabir-dlja-bbq</url>
+<currencyId>UAH</currencyId>
+<categoryId>100061</categoryId>
+<price>890</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/Set%20BBQ/set1.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/Set%20BBQ/set2.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/Set%20BBQ/jpg/3.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt; &lt;span id="docs-internal-guid-bf42336f-7fff-1024-59e0-b9d067d5a7ba"&gt; &lt;span style="font-size: 12pt; font-family: Arial; background-color: transparent; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; vertical-align: baseline; white-space: pre-wrap;"&gt;Все необхідне для приготування шашликів чи барбекю меню зібране в одному наборі. Зручний чохол з липучками тримає все на своїх місцях та ви точно не загубите його по дорозі на пікнік. Всі інструменти виготовлені з високоякісної харчової нержавіючої сталі, що свідчить про довгий термін експлуатації. &lt;/span&gt; &lt;/span&gt; &lt;br&gt; &lt;/p&gt;</description>
+<quantity_in_stock>10</quantity_in_stock>
+<param name="Матеріал">нержавіюча сталь, пластик</param>
+<param name="Гарантія">14 днів</param>
+<param name="Комплектація">виделка, ніж, лопатка, силіконова щіточка, щипці, чохол</param></offer>
+<offer id="65" available="true" in_stock="true" selling_type="r">
+<name>Корзина-деко Daddy Smoke для овочів велика</name>
+<vendorCode>30030026</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/korzina-deko-dlja-ovoshhej-gril-bolshaja</url>
+<currencyId>UAH</currencyId>
+<categoryId>100061</categoryId>
+<price>1620</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DECO%20LARGE/jpg/2lotBIG.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DECO%20LARGE/jpg/1lotBIG.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Зручне рішення для любителів великої компанії та овочів гриль. Шматочки овочів приготовані в корзині збережуть цілісність та не будуть випадати як з шампурів. Деко виготовлено з харчової нержавіючої сталі товщиною 1,5 мм. Така товщина металу гарантує довгий термін експлуатації. Підходить для всіх стаціонарних мангалів&lt;br&gt; &lt;br&gt; &lt;/p&gt; &lt;p&gt; &lt;b&gt;Правила використання:&lt;/b&gt; &lt;br&gt;-  не заливайте водою гаряче деко&lt;br&gt;-  не використовуйте деко на відкритому вогні довше ніж 30 хв&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>10</quantity_in_stock>
+<param name="Розміри (ДхШхВ), мм">300х285х60 мм (розмір без урахування ручок)</param>
+<param name="Матеріал">нержавіюча сталь</param>
+<param name="Вага">1,25 кг</param>
+<param name="Гарантія">12 місяців (за належного використання)</param>
+<param name="Товщина стінок">1,5 мм</param></offer>
+<offer id="66" available="true" in_stock="true" selling_type="r">
+<name>Корзина-деко Daddy Smoke для овочів мала</name>
+<vendorCode>30030027</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/korzina-deko-dlja-ovoshhej-gril-malaja</url>
+<currencyId>UAH</currencyId>
+<categoryId>100061</categoryId>
+<price>720</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DECO%20SMALL/jpg/1lotok.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DECO%20SMALL/jpg/2lotok.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Зручне рішення для любителів овочів гриль. Шматочки овочів приготовані в корзині збережуть цілісність та не будуть випадати як з шампурів. Невеликі розміри деко дозволять готувати шашлик си стейки одночасно з овочами.&lt;/p&gt; &lt;p&gt;Підходить для всіх стаціонарних мангалів&lt;/p&gt; &lt;p&gt; &lt;b&gt;Правила використання:&lt;/b&gt; &lt;/p&gt; &lt;p&gt;-  не заливайте водою гаряче деко&lt;/p&gt; &lt;p&gt;-  не використовуйте деко на відкритому вогні довше ніж 30 хв&lt;/p&gt;</description>
+<quantity_in_stock>10</quantity_in_stock>
+<param name="Розміри (ДхШхВ), мм">200х150х57 мм (розмір без урахування ручок)</param>
+<param name="Матеріал">нержавіюча сталь</param>
+<param name="Вага">0,35 кг</param>
+<param name="Гарантія">12 місяців (за належного використання)</param>
+<param name="Товщина стінок">1 мм</param></offer>
+<offer id="67" available="true" in_stock="true" selling_type="r">
+<name>Контейнер Daddy Smoke для копчення тріскою</name>
+<vendorCode>30030028</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/kontejner-dlja-kopchenija-treskoj</url>
+<currencyId>UAH</currencyId>
+<categoryId>100061</categoryId>
+<price>1015</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/CONTAINER/jpg/1konteyner.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/CONTAINER/jpg/2konteyner.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;За допомогою контейнера для тріски ви з легкістю можете перетворити мангал-барбекю чи гриль в коптильню гарячого копчення. Конструкція ретельно продумана нашими конструкторами допоможе додати стравам приємних ноток копченостей.&lt;br&gt; &lt;/p&gt; &lt;p&gt;Підходить для всіх стаціонарних мангалів, грилів та барбекю&lt;/p&gt; &lt;p&gt; &lt;b&gt;Правила використання:&lt;/b&gt; &lt;/p&gt; &lt;p&gt;-  не заливайте водою гарячий контейнер&lt;/p&gt; &lt;p&gt;-  не використовуйте контейнер протягом всього приготування страв. Кладіть його на вугілля за 10 хв до повної готовності.&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>10</quantity_in_stock>
+<param name="Розміри (ДхШхВ), мм">305х105х50 мм</param>
+<param name="Матеріал">нержавіюча сталь</param>
+<param name="Вага">0,77 кг</param>
+<param name="Гарантія">12 місяців (за належного використання)</param>
+<param name="Товщина стінок">1,5 мм</param></offer>
+<offer id="68" available="true" in_stock="true" selling_type="r">
+<name>Щітка Daddy Smoke для очищення мангалу та грилю</name>
+<vendorCode>30030033</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/shhetka-dlja-ochistki-mangala-i-grilja</url>
+<currencyId>UAH</currencyId>
+<categoryId>100059</categoryId>
+<price>360</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BRUSH/jpg/1trrrr.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BRUSH/jpg/2trrrr.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BRUSH/jpg/4trrrr.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BRUSH/jpg/3trrrr.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;За допомогою довгої ручки з легкістю можна очистити найглибші кути мангала та гриля. Скребок, щітка та губка поєднані на одній ручці допоможуть очистити барбекю за допомогою 1-го аксесуара.&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Матеріал">нержавіюча сталь, пластик</param>
+<param name="Гарантія">14 днів</param>
+<param name="Довжина">43 см</param>
+<param name="Комплектація">скребок, щітка з нержавіючої сталі, губка</param></offer>
+<offer id="69" available="" in_stock="false" selling_type="r">
+<name>Стартер Daddy Smoke для розпалу вугілля</name>
+<vendorCode>30030032</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/starter-dlja-razzhiganija-uglja</url>
+<currencyId>UAH</currencyId>
+<categoryId>100061</categoryId>
+<price>720</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/STARTER/jpg/2start.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/STARTER/jpg/1start.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/STARTER/jpg/3start.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;За допомогою стартера ви можете підготувати вугілля за лічені хвилини без допомоги рідких хімічних речовин – спирту, розпалювачу тощо. Засипавши вугілля в стартер та розпаливши його за допомогою сухого палива. Вже через 10-15 хв ви отримаєте вугілля на якому можна готувати.&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>0</quantity_in_stock>
+<param name="Розміри (ДхШхВ), мм">170х280х270 мм</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">0,77 кг</param>
+<param name="Гарантія">14 днів</param>
+<param name="Тип палива">вугілля</param></offer>
+<offer id="70" available="true" in_stock="true" selling_type="r">
+<name>Підставка під казан Daddy Smoke </name>
+<vendorCode>30010091</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/podstavka-pod-kazan</url>
+<currencyId>UAH</currencyId>
+<categoryId>100073</categoryId>
+<price>1050</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/STAND%20UNDER/pidstavka1.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/STAND%20UNDER/pidstavka2.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/STAND%20UNDER/jpg/2pid.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/STAND%20UNDER/jpg/3pid.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/STAND%20UNDER/pidstavka3.png</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Підставка під казан допоможе зручно розмістити казан або сковорідку WOK прямо на мангалі. Діаметр отвору 29 см. Одночасно можна готувати на підставці та на шампурах. Сталь товщиною 4 мм дозволить користуватись аксесуаром довгі роки. Виріб покрито жаростійкої фарбою, яка на довгий час захистить метал від корозії. &lt;/p&gt; &lt;p&gt;Підходить для всіх стаціонарних мангалів DADDY SMOKE&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>5</quantity_in_stock>
+<param name="Покриття">жаростійка фарба</param>
+<param name="Розміри (ДхШхВ), мм">360х350х160 мм</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">2 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Товщина стінок">4 мм</param></offer>
+<offer id="71" available="true" in_stock="true" selling_type="r">
+<name>Шампури Daddy Smoke з нержавіючої сталі</name>
+<vendorCode>30010060</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/shampuri-iz-nerzhavejushhej-stali</url>
+<currencyId>UAH</currencyId>
+<categoryId>100061</categoryId>
+<price>46</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/SPOKES/jpg/1shampu.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/SPOKES/jpg/2shampu.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/SPOKES/jpg/3shampu.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/SPOKES/jpg/4shampu.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/SPOKES/jpg/5shampu.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Завжди необхідний атрибут для любителів традиційного шашлику або шашлику з риби. Виконані з нержавіючої сталі – шампури прослужать вам довгі роки.&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>55</quantity_in_stock>
+<param name="Розміри (ДхШхВ), мм">550х10х2 мм</param>
+<param name="Матеріал">нержавіюча сталь</param>
+<param name="Гарантія">14 днів</param></offer>
+<offer id="72" available="true" in_stock="true" selling_type="r">
+<name>Чохол Daddy Smoke для мангалу-барбекю на 12 шампурів</name>
+<vendorCode>30010066</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/chehol-dlja-mangala</url>
+<currencyId>UAH</currencyId>
+<categoryId>100059</categoryId>
+<price>1340</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/COVER%20BBQ12/jpg/1twelve.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/COVER%20BBQ12/jpg/3twelve.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/COVER%20BBQ12/jpg/2twelve.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Пошитий зі щільної, водонепроникної тканини – 600 den. Чохол захистить ваш мангал від бруду, пилу, дощу та вологи. Ви без побоювань можете залишати мангал з підготовленими в ньому дровами або вугіллям під чохлом і при першій необхідності він буде готовий до використання. Потрібно буде лише зняти чохол. Як тканина так і нанесений логотип не схильні до вигорання на сонці, мають стійкість до впливу дощу.&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>30</quantity_in_stock>
+<param name="Розміри (ДхШхВ), мм">1250х350х880</param>
+<param name="Матеріал">водонепроникна тканина</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Моделі мангалів">мангал-барбекю на 12 шампурів</param>
+<param name="Щільність">600 den</param>
+<param name="Форм фактор">повнорозмірний чохол накидного типу</param></offer>
+<offer id="73" available="true" in_stock="true" selling_type="r">
+<name>Кухарський фартух Daddy Smoke із тканини бежевий</name>
+<vendorCode>30030034</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/kuharskij-fartuh-iz-tkani</url>
+<currencyId>UAH</currencyId>
+<categoryId>100061</categoryId>
+<price>1100</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/FABRIC%20COOK%27S%20APRON/jpg/1korichneviy.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/FABRIC%20COOK%27S%20APRON/jpg/2korichneviy.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/FABRIC%20COOK%27S%20APRON/jpg/3korichneviy.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/FABRIC%20COOK%27S%20APRON/jpg/5korichneviy.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/FABRIC%20COOK%27S%20APRON/jpg/6korichneviy.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/FABRIC%20COOK%27S%20APRON/jpg/8korichneviy.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/FABRIC%20COOK%27S%20APRON/jpg/7korichneviy.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Легка та, в той самий час, щільна тканина буде непомітною під час приготування їжі. Фартух захистить вас від небажаних жирних плям на одязі та з легкістю відпирається від забруднень. Зручна та якісна фурнітура робить фартух надзвичайно зручним та практичним. Зручні лямки дозволяють регулювати розмір індивідуально. &lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>41</quantity_in_stock>
+<param name="Матеріал">шкіра, тканина</param>
+<param name="Гарантія">1 місяць</param>
+<param name="Розмір">s-m</param>
+<param name="Переваги">3 кишені, регульована довжина шлейок</param>
+<param name="Фурнітура">нержавіюча сталь</param>
+<param name="Кольори">чорний, бежевий</param></offer>
+<offer id="76" available="true" in_stock="true" selling_type="r">
+<name>Шкіряний фартух Daddy Smoke чорний</name>
+<vendorCode>30030036</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/kojanyy-fartuk</url>
+<currencyId>UAH</currencyId>
+<categoryId>100061</categoryId>
+<price>5400</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DICKY/jpg/8_shkira_black.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DICKY/jpg/2_shkira_black.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DICKY/jpg/1_shkira_black.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DICKY/jpg/3_shkira_black.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DICKY/jpg/4_shkira_black.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DICKY/jpg/5_shkira_black.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DICKY/jpg/6_shkira_black.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DICKY/jpg/7_shkira_black.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DICKY/jpg/9_shkira_black.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DICKY/jpg/10_shkira_black.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Високоякісна шкіра великої рогатої худоби, з нанесенням воскового покриття – еластична та надзвичайно приємна на відчуття. Зручна та якісна фурнітура робить фартух надзвичайно зручним та практичним.  Зручні лямки дозволяють регулювати розмір індивідуально. &lt;/p&gt; &lt;p&gt;Колір натуральної шкіри може несуттєво відрізнятися відтінком від того, що на фото, та мати потертості.&lt;br&gt; &lt;/p&gt; &lt;div&gt;Кольори: чорний, бурий, світло-коричневий&lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Матеріал">шкіра</param>
+<param name="Гарантія">1 місяць</param>
+<param name="Розмір">s-l</param>
+<param name="Переваги">2 кишені, регульована довжина шлейок</param>
+<param name="Фурнітура">нержавіюча сталь</param>
+<param name="Кольори">чорний</param></offer>
+<offer id="77" available="true" in_stock="true" selling_type="r">
+<name>Шкіряний фартух Daddy Smoke світло-коричневий</name>
+<vendorCode>30030037</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/kozhanyy-fartuk</url>
+<currencyId>UAH</currencyId>
+<categoryId>100061</categoryId>
+<price>5400</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DICKY%20light%20brown/jpg/1shkirka.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DICKY%20light%20brown/jpg/7shkirka.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DICKY%20light%20brown/jpg/8shkirka.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DICKY%20light%20brown/jpg/6shkirka.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DICKY%20light%20brown/jpg/4shkirka.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DICKY%20light%20brown/jpg/3shkirka.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DICKY%20light%20brown/jpg/2shkirka.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Високоякісна шкіра великої рогатої худоби, з нанесенням воскового покриття – еластична та надзвичайно приємна на відчуття. Зручна та якісна фурнітура робить фартух надзвичайно зручним та практичним. Зручні лямки дозволяють регулювати розмір індивідуально. &lt;/p&gt; &lt;div&gt; &lt;span id="docs-internal-guid-56c686cd-7fff-3ea5-d7f7-fdb1953b1406"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; vertical-align: baseline;"&gt;Кольори: світло-коричневий, чорний, бурий&lt;/span&gt; &lt;/span&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>10</quantity_in_stock>
+<param name="Матеріал">шкіра</param>
+<param name="Гарантія">1 місяць</param>
+<param name="Розмір">s-l</param>
+<param name="Переваги">2 кишені, регульована довжина шлейок</param>
+<param name="Фурнітура">нержавіюча сталь</param>
+<param name="Кольори">світло-коричневий* Колір натуральної шкіри може несуттєво відрізнятися відтінком від того, що на фото, та мати потертості.</param></offer>
+<offer id="78" available="true" in_stock="true" selling_type="r">
+<name>Мангал-барбекю на 8 шампурів</name>
+<vendorCode>30010041</vendorCode>
+<url>https://daddysmoke.com.ua/mangali/mangal-barbekju-na-8-shampuriv</url>
+<currencyId>UAH</currencyId>
+<categoryId>100059</categoryId>
+<price>10700</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BBQ%208/jpg/2024/1.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BBQ%208/jpg/2024/2.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BBQ%208/jpg/2024/3.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BBQ%208/jpg/2024/4.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BBQ%208/jpg/2024/5.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BBQ%208/jpg/2024/6.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BBQ%208/jpg/2024/7.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Готувати на такому мангалі одне насолоду, оскільки тут продумані всі деталі. Зручні полиці по обидва боки дають змогу розмістити все необхідне, що під час приготування потрібно під рукою. Мангал дозволяє готувати різноманітні страви: шашлик або овочі на шампурах, м'ясо та рибу на решітці гриль, а за допомогою тріски та накривши кришкою, можна використовувати як коптильню.&lt;br&gt; &lt;/p&gt;</description>
+<quantity_in_stock>99</quantity_in_stock>
+<param name="Місткість">8 шампурів</param>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">1040х350х890 мм</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">30 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Розмір робочої поверхні гриля, мм">530х310</param>
+<param name="Тип мангалу">Стаціонарний</param>
+<param name="Товщина сталі">3 мм</param>
+<param name="Комплектація">мангал, полиця для інвентарю, 2 бокові полиці, зольник, решітка гриль з харчової нержавіючої сталі, 2 колеса.</param></offer>
+<offer id="79" available="" in_stock="false" selling_type="r">
+<name>Мангал-барбекю Daddy Smoke на 6 шампурів</name>
+<vendorCode>30010040</vendorCode>
+<url>https://daddysmoke.com.ua/mangali/mangal-barbekju-na-6-shampurov</url>
+<currencyId>UAH</currencyId>
+<categoryId>100059</categoryId>
+<price>8800</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BBQ%206/jpg/2six.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BBQ%206/jpg/1six.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BBQ%206/jpg/DSC_0762-22.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Смачна вечеря приготована на мангалі чи грилі – все це ви можете зробити за допомогою одного пристрою. Засипавши тріску на розжарене вугілля ви отримаєте ще і можливість підкоптити продукти. Невеликі габаритні розміри та містка решітка гриль дозволять нагодувати велику компанію. Полиця буде зручним доповненням для розміщення дров, вугілля та кухонних девайсів.&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>0</quantity_in_stock>
+<param name="Місткість">6 шампурів</param>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">410х412х890 мм</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">21 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Тип мангалу">стаціонарний</param>
+<param name="Товщина сталі">3 мм</param>
+<param name="Комплектація">мангал, полиця для інвентарю, зольник, решітка гриль з харчової нержавіючої сталі.</param></offer>
+<offer id="80" available="true" in_stock="true" selling_type="r">
+<name>Гриль-барбекю Brooklyn Big</name>
+<vendorCode>30030052</vendorCode>
+<url>https://daddysmoke.com.ua/mangali/mangal-brooklin-big</url>
+<currencyId>UAH</currencyId>
+<categoryId>100072</categoryId>
+<price>12300</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BROOKLIN%2012/jpg/5broo.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BROOKLIN%2012/jpg/IMG_8883.JPG</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BROOKLIN%2012/jpg/4broo.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BROOKLIN%2012/jpg/1broo.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BROOKLIN%2012/jpg/2broo.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BROOKLIN%2012/jpg/3broo.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BROOKLIN%2012/3.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BROOKLIN%2012/DSC_0148.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BROOKLIN%2012/1.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BROOKLIN%2012/2.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;Гриль-барбекю «Brooklyn» відрізняється чіткістю ліній та відмінним дизайном. Ці грилі&lt;/span&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt; &lt;/span&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;продумані до найменшого гвинтика. Жаровня гриля має подвійну стінку, що забезпечує довшу та якіснішу віддачу температури, а ще захистить вас від опіків. Правильна форма кришки, шибер та отвори на дні забезпечують ефективну конвекцію повітря в жаровні. &lt;/span&gt; &lt;/p&gt; &lt;p&gt;Одночасно можна готувати на шампурах та на решітці гриль. Під шампури є спеціальні місця, щоб зручно було закривати кришку при їх використанні. Гарячі решітки можна знімати з’ємниками, які йдуть в комплекті. Решітки гриль та з’ємники виготовлені з харчової нержавіючої сталі, що значно продовжить термін експлуатації та буде більш безпечним для вас. &lt;br&gt; &lt;/p&gt; &lt;p&gt;Особливість цієї лінійки це кількість простору, який можна використовувати. Бокові полиці можна встановлювати на 2 рівні. Шампури ви можете повісити на їх нижню частину. Дві нижні полиці дозволять розмістити решту необхідного під час приготування, а для лопаток, щипців та інших приборів збоку є планка-тримач. ЇЇ ви можете встановити на обох бокових стінках, так і на обох бокових поличках. Окремий плюс для шульги. Грилі покриті фарбою Thermodoor 600 ASS BBQ навіть від частого та тривалого використання зберігає гарний стан. З таким грилем ви точно отримаєте задоволення від процесу приготування. &lt;br&gt; &lt;/p&gt; &lt;p&gt;Решітка гриль виготовлена з харчової нержавіючої сталі, яка найбільш витривала до корозії та абсолютно безпечна для здоров’я людини.&lt;br&gt; &lt;/p&gt;</description>
+<quantity_in_stock>76</quantity_in_stock>
+<param name="Місткість">12 шампурів</param>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">1250х385х950 мм</param>
+<param name="Вага">52 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Розмір робочої поверхні гриля, мм">700х350</param>
+<param name="Тип мангалу">стаціонарний</param>
+<param name="Товщина сталі">Жаровня — 3 мм, Стійки, полички, кришка — 1,5 мм</param>
+<param name="Комплектація">мангал, 2 полиці для інвентарю, 2 бокові полиці, зольник, решітка гриль з харчової нержавіючої сталі.</param></offer>
+<offer id="81" available="true" in_stock="true" selling_type="r">
+<name>Гриль-барбекю Brooklyn Small</name>
+<vendorCode>30030053</vendorCode>
+<url>https://daddysmoke.com.ua/mangali/mangal-brooklyn-small</url>
+<currencyId>UAH</currencyId>
+<categoryId>100072</categoryId>
+<price>10500</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BROOKLIN%208/jpg/4little.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BROOKLIN%208/jpg/IMG_8883.JPG</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BROOKLIN%208/jpg/1little.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BROOKLIN%208/jpg/2little.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BROOKLIN%208/jpg/3little.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BROOKLIN%2012/2.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BROOKLIN%2012/3.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BROOKLIN%2012/1.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt; Гриль-барбекю «Brooklyn» відрізняється чіткістю ліній та відмінним дизайном. Ці грилі&lt;/span&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt; &lt;/span&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;продумані до найменшого гвинтика. Жаровня гриля має подвійну стінку, що забезпечує довшу та якіснішу віддачу температури, а ще захистить вас від опіків. Правильна форма кришки, шибер та отвори на дні забезпечують ефективну конвекцію повітря в жаровні. &lt;/span&gt; &lt;/p&gt; &lt;p&gt;Одночасно можна готувати на шампурах та на решітці гриль. Під шампури є спеціальні місця, щоб зручно було закривати кришку при їх використанні. Гарячі решітки можна знімати з’ємниками, які йдуть в комплекті. Решітки гриль та з’ємники виготовлені з харчової нержавіючої сталі, що значно продовжить термін експлуатації та буде більш безпечним для вас. &lt;br&gt; &lt;/p&gt; &lt;p&gt;Особливість цієї лінійки це кількість простору, який можна використовувати. Бокові полиці можна встановлювати на 2 рівні. Шампури ви можете повісити на їх нижню частину. Дві нижні полиці дозволять розмістити решту необхідного під час приготування, а для лопаток, щипців та інших приборів збоку є планка-тримач. ЇЇ ви можете встановити на обох бокових стінках, так і на обох бокових поличках. Окремий плюс для шульги. Грилі покриті фарбою Thermodoor 600 ASS BBQ навіть від частого та тривалого використання зберігає гарний стан. З таким грилем ви точно отримаєте задоволення від процесу приготування. &lt;br&gt; &lt;/p&gt; &lt;p&gt;Решітка гриль виготовлена з харчової нержавіючої сталі, яка найбільш витривала до корозії та абсолютно безпечна для здоров’я людини.&lt;br&gt; &lt;/p&gt;</description>
+<quantity_in_stock>93</quantity_in_stock>
+<param name="Місткість">8 шампурів</param>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">1030х385х950 mm</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">42 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Розмір робочої поверхні гриля, мм">530х350</param>
+<param name="Тип мангалу">стаціонарний</param>
+<param name="Товщина стінок">жаровня – 3 ммкришка, полиці, стійки – 1,5 мм</param>
+<param name="Комплектація">мангал, 2 полиці для інвентарю, 2 бокові полиці, зольник, решітка гриль з харчової нержавіючої сталі.</param></offer>
+<offer id="82" available="true" in_stock="true" selling_type="r">
+<name>Мангал стаціонарний Daddy Smoke на 12 шампурів</name>
+<vendorCode>30010038</vendorCode>
+<url>https://daddysmoke.com.ua/mangali/mangal-stacionarnij-na-12-shampuriv</url>
+<currencyId>UAH</currencyId>
+<categoryId>100059</categoryId>
+<price>9600</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DS%2012/jpg/2024/2.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DS%2012/jpg/2024/3.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DS%2012/jpg/M9.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DS%2012/jpg/2024/5.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DS%2012/jpg/2024/4.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Містка решітка гриль дозволить приготувати BBQ для великої компанії. Також мангал розрахований на приготування традиційного шашлику чи інших страв на шампурах. За допомогою коліс ви з легкістю можете переміщати мангал по ділянці. Жаростійка фарба витримує температуру до 500°C. Цього буде достатньо для понад 5 років використання.&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>79</quantity_in_stock>
+<param name="Місткість">12 шампурів</param>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">1240х350х895 мм</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">32 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Тип мангалу">стаціонарний</param>
+<param name="Товщина сталі">3 мм</param>
+<param name="Комплектація">мангал, полиця для інвентарю, 2 бокові полиці, зольник, 2 колеса.</param></offer>
+<offer id="83" available="true" in_stock="true" selling_type="r">
+<name>Мангал стаціонарний Daddy Smoke на 8 шампурів</name>
+<vendorCode>30030049</vendorCode>
+<url>https://daddysmoke.com.ua/mangali/mangal-stacionarnij-na-8-shampuriv</url>
+<currencyId>UAH</currencyId>
+<categoryId>100059</categoryId>
+<price>8600</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DS%208/jpg/1na8.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DS%208/jpg/2na8.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DS%208/jpg/3na8.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DS%208/jpg/4na8.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DS%208/jpg/5na8.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Незалежно від того ви досвідчений кулінар чи початківець страви приготовані на мангалі залишать задоволеними всіх друзів та близьких. Розміри жаровні дозволять приготувати м’ясо, овочі та улюблену їжу на велику компанію. Модель поєднує в собі найважливіші деталі: надійну конструкцію, стильний дизайн та зручний функціонал. &lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>97</quantity_in_stock>
+<param name="Місткість">8 шампурів</param>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">1050х350х895 мм</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">26 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Тип мангалу">стаціонарний</param>
+<param name="Товщина сталі">3 мм</param>
+<param name="Комплектація">мангал, полиця для інвентарю, 2 бокові полиці, зольник, 2 колеса.</param></offer>
+<offer id="85" available="" in_stock="false" selling_type="r">
+<name>BBQ Desk Daddy Smoke на 12 шампурів</name>
+<vendorCode>30030006</vendorCode>
+<url>https://daddysmoke.com.ua/mangali/bbq-desk-daddy-smoke-na-12-shampuriv</url>
+<currencyId>UAH</currencyId>
+<categoryId>100059</categoryId>
+<price>13550</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BBQ%20DESK%2012/jpg/1parta.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BBQ%20DESK%2012/jpg/2parta.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BBQ%20DESK%2012/jpg/3parta.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Мангал-барбекю виконаний у стильному та зручному для використання  дизайні, який дозволить вам не тільки приготувати смачні страви, а і створити затишок на подвір’ї. Поєднання мангала-барбекю та столу дають змогу створити повноцінну робочу зону. Надійна металева конструкція в поєднанні з вільховими дошками створюють відмінну картинку на вашому подвір’ї. &lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>0</quantity_in_stock>
+<param name="Місткість">12 шампурів</param>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">1200х850х1060 мм</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">58 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Тип мангалу">стаціонарний</param>
+<param name="Товщина сталі">3 мм</param>
+<param name="Комплектація">мангал, полиця для інвентарю, дерев’яний стіл, металева полиця, зольник, решітка гриль з харчової нержавіючої сталі.</param></offer>
+<offer id="86" available="" in_stock="false" selling_type="r">
+<name>Мангал стаціонарний Daddy Smoke на 15 шампурів</name>
+<vendorCode>30030029</vendorCode>
+<url>https://daddysmoke.com.ua/mangali/mangal-stacionarnij-na-15-shampuriv</url>
+<currencyId>UAH</currencyId>
+<categoryId>100059</categoryId>
+<price>6970</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DS%2015/jpg/mangal_na_15.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DS%2015/jpg/3ogo.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DS%2015/jpg/2ogo.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DS%2015/jpg/1ogo.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Габаритні розміри цього мангала дозволять нагодувати дуже велику компанію близьких. Високоякісний метал товщиною 3 мм дозволить вам готувати на мангалі довгі роки. Надійні металеві полиці по обидва боки жаровні — чудове доповнення до функціонала мангала. В комплекті з мангалом ви отримаєте совок та кочергу для зручного очищення від вугілля.&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>0</quantity_in_stock>
+<param name="Місткість">15 шампурів</param>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">1750х350х850 мм</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">30 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Тип мангалу">стаціонарний</param>
+<param name="Товщина сталі">3 мм</param>
+<param name="Комплектація">мангал, полиця для інвентарю, 2 металеві полиці, кочерга, совок</param></offer>
+<offer id="87" available="true" in_stock="true" selling_type="r">
+<name>Смокер Texas вугільний </name>
+<vendorCode>30010114</vendorCode>
+<url>https://daddysmoke.com.ua/grili-ds/vugilnij-smoker-texas</url>
+<currencyId>UAH</currencyId>
+<categoryId>100072</categoryId>
+<price>31800</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/SMOKER/jpg/smoke_1.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/SMOKER/jpg/1smoker.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/SMOKER/jpg/17.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/SMOKER/1.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/SMOKER/2.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/SMOKER/3.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/SMOKER/4.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/SMOKER/5.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/SMOKER/6.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/SMOKER/7.png</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Смокер – це перш за все зручний та функціональний гриль з двома рівнями решіток. Також гриль поєднує в собі функції пічки під казан та найголовніше – справжнього смокера. Можливість готувати одночасно 2 та більше страви чудова можливість приготувати різноманітне гриль меню не витрачаючи на це пів дня. Головна перевага смокера це можливість готувати страви гарячого копчення не купуючи окремо коптильню, а просто замінивши днище. Всередині смокер не фарбується для того, щоб фарба під час приготування продуктів не потрапляла на них.&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>82</quantity_in_stock>
+<param name="Місткість">2 решітки гриль, піч під казан</param>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">1400х630х1070 мм (без урахування димаря)</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">121 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Тип грилю">стаціонарний</param>
+<param name="Розмір робочої поверхні гриля, мм">700х410, 700х220</param>
+<param name="Товщина сталі">4 мм</param>
+<param name="Комплектація">смокер, полиця для інвентарю, полиця з нержавіючої сталі, піч під казан, змінне днище для копчення, димар, ручка для переміщення, 2 решітки гриль з харчової нержавіючої сталі, кочерга, 2 колеса</param></offer>
+<offer id="88" available="" in_stock="false" selling_type="r">
+<name>Гриль-барбекю Texas Big вугільний </name>
+<vendorCode>30010094</vendorCode>
+<url>https://daddysmoke.com.ua/grili-ds/vugilnij-gril-barbekju-texas-big</url>
+<currencyId>UAH</currencyId>
+<categoryId>100072</categoryId>
+<price>19030</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/GRILL%20TEXAS%20BIG/jpg/texaska_b1.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/GRILL%20TEXAS%20SMALL/1.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/GRILL%20TEXAS%20BIG/jpg/1big1.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/GRILL%20TEXAS%20SMALL/2.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/GRILL%20TEXAS%20SMALL/4.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/GRILL%20TEXAS%20SMALL/3.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/GRILL%20TEXAS%20BIG/jpg/DSC15223.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Ця модель гриля виготовлена методом вальцювання листового металу. Всередині гриль барбекю не фарбується для того, щоб фарба під час приготування продуктів не потрапляла на них. 3 решітки гриль розміщені на 2х рівнях дозволяють готувати м’ясо та овочі одночасно. Конструкцією гриля передбачений отвір для комфортного очищення від сажі та вугілля. Ручка та колеса дозволяють з легкісттю переміщати гриль ділянкою. &lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>0</quantity_in_stock>
+<param name="Місткість">2 решітки гриль</param>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">950х630х1070 мм (без урахування димаря)</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">81 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Тип грилю">стаціонарний</param>
+<param name="Розмір робочої поверхні гриля, мм">700х410, 700х220</param>
+<param name="Товщина сталі">4 мм</param>
+<param name="Комплектація">гриль, полиця для інвентарю, полиця з нержавіючої сталі, димар, ручка для переміщення, 2 решітки гриль з харчової нержавіючої сталі, кочерга, 2 колеса.</param></offer>
+<offer id="89" available="" in_stock="false" selling_type="r">
+<name>Гриль-барбекю Daddy Smoke  Texas Small вугільний </name>
+<vendorCode>30010093</vendorCode>
+<url>https://daddysmoke.com.ua/grili-ds/vugilnij-gril-barbekju-texas-small</url>
+<currencyId>UAH</currencyId>
+<categoryId>100072</categoryId>
+<price>13180</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/GRILL%20TEXAS%20SMALL/jpg/texaska_s1.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/GRILL%20TEXAS%20SMALL/jpg/texaska_s.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/GRILL%20TEXAS%20SMALL/jpg/1littlesmall.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/GRILL%20TEXAS%20SMALL/1.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/GRILL%20TEXAS%20SMALL/%20%D1%84%D0%BE%D1%82%D0%BE%20%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D1%96%D0%B2.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/GRILL%20TEXAS%20SMALL/2.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/GRILL%20TEXAS%20SMALL/3.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/GRILL%20TEXAS%20SMALL/4.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Детально продумана конструкція гриля в поєднанні зі стильним дизайном не залишить байдужим навіть найбільших критиків. Виготовлений з металу товщиною 5 мм, гриль прослужить вам досить тривалий термін. Містка решітка дозволяє одночасно готувати на велику компанію, а за допомогою кришки можна злегка підкоптити готовий продукт. За допомогою термометру ви можете контролювати і підтримувати одну температуру під час приготування.&lt;br&gt; &lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>0</quantity_in_stock>
+<param name="Місткість">1 решітка гриль</param>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">750х400х950 мм (без урахування димаря)</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">58 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Тип грилю">стаціонарний</param>
+<param name="Розмір робочої поверхні гриля, мм">520х300</param>
+<param name="Товщина сталі">5 мм</param>
+<param name="Комплектація">гриль, полиця для інвентарю, полиця з харчової нержавіючої сталі, димар, ручка для переміщення, решітка гриль з харчової нержавіючої сталі, кочерга, 2 колеса.</param></offer>
+<offer id="90" available="true" in_stock="true" selling_type="r">
+<name>Портативна чаша для вогню від Daddy Smoke Florida Big</name>
+<vendorCode>30030030</vendorCode>
+<url>https://daddysmoke.com.ua/chashi-dlja-vognju/kruglij-gril-florida-big</url>
+<currencyId>UAH</currencyId>
+<categoryId>100069</categoryId>
+<price>4700</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/FLORIDA%20BIG/jpg/1flor.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/FLORIDA%20BIG/jpg/2flor.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;Кругла чаша для вогню стане чудовим доповненням до вашої дачної ділянки. Досить невеликі габарити та містка решітка гриль дозволять нагодувати та зігріти компанію друзів. Сталь товщиною 3 мм та жаростійке покриття це не тільки про стильний зовнішній вигляд, а про надійну конструкцію. &lt;/span&gt; &lt;/p&gt; &lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;У комплекті йде решітка із нержавіючої сталі, що дозволяє використовувати вогнище як барбекю. Вона встановлюється за допомогою трьох кріплень з трьома рівнями, що дозволяє обирати відстань до вогню. Без решітки вогнище може використовуватися як чаша для багаття.&lt;/span&gt; &lt;/p&gt;</description>
+<quantity_in_stock>98</quantity_in_stock>
+<param name="Місткість">1 решітка гриль</param>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">730х555 мм</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">15,3 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Тип грилю">портативний</param>
+<param name="Товщина сталі">3 мм</param>
+<param name="Комплектація">жаровня, решітка гриль з харчової нержавіючої сталі, ніжки</param></offer>
+<offer id="91" available="true" in_stock="true" selling_type="r">
+<name>Портативна чаша для вогню від Daddy Smoke Florida Small</name>
+<vendorCode>30030031</vendorCode>
+<url>https://daddysmoke.com.ua/chashi-dlja-vognju/kruglij-gril-florida-small</url>
+<currencyId>UAH</currencyId>
+<categoryId>100069</categoryId>
+<price>3360</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/FLORIDA%20SMALL/jpg/3florrida.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/FLORIDA%20SMALL/jpg/1florrida.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/FLORIDA%20SMALL/jpg/2florrida.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/FLORIDA%20SMALL/jpg/4florrida.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;Така чаша для вогню стане чудовим рішенням для виїзду на природу невеликою компанією. За допомогою розбірної конструкції ви з легкістю зможете  покласти її в багажник авто, вона не займе багато місця. &lt;/span&gt; &lt;/p&gt; &lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;Маленькі габарити вогнища стануть в пригоді власникам маленьких ділянок. У комплекті йде решітка із нержавіючої сталі, що дозволяє використовувати вогнище як барбекю. Вона встановлюється за допомогою трьох кріплень з трьома рівнями, що дозволяє обирати відстань до вогню. Без решітки вогнище може використовуватися як чаша для багаття.&lt;/span&gt; &lt;/p&gt;</description>
+<quantity_in_stock>95</quantity_in_stock>
+<param name="Місткість">1 решітка гриль</param>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">585х410 мм</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">9 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Тип грилю">портативний</param>
+<param name="Товщина сталі">3 мм</param>
+<param name="Комплектація">жаровня, решітка гриль з харчової нержавіючої сталі, ніжки</param></offer>
+<offer id="93" available="" in_stock="false" selling_type="r">
+<name>Гриль бочка Daddy Smoke вугільна</name>
+<vendorCode>30010057</vendorCode>
+<url>https://daddysmoke.com.ua/grili-ds/gril-bochka</url>
+<currencyId>UAH</currencyId>
+<categoryId>100072</categoryId>
+<price>5620</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BARREL%20GRILL/jpg/3bo.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BARREL%20GRILL/jpg/1bo.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BARREL%20GRILL/jpg/2bo.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Практичне та незвичне рішення для грилю. Конструкція гриль бочки ретельно продумана для максимально зручного використання. Бочка передбачена для приготування страв на вугіллі. Днище жаровні перфороване, що сприяє осипанню сажі на дно бочки, де розміщений отвір для очищення. Додавши трохи тріски на розжарене вугілля ви отримаєте страви з приємним ароматом диму.&lt;br&gt; &lt;/p&gt;</description>
+<quantity_in_stock>0</quantity_in_stock>
+<param name="Покриття">жаростійка емаль</param>
+<param name="Розміри (ДхШхВ), мм">870х600 мм</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">25 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Тип грилю">стаціонарний</param>
+<param name="Товщина сталі">2 мм</param>
+<param name="Комплектація">бочка, жаровня, решітка гриль з харчової нержавіючої сталі, кришка.</param></offer>
+<offer id="94" available="" in_stock="false" selling_type="r">
+<name>Піч під казан Daddy Smoke дровяна</name>
+<vendorCode>30010042</vendorCode>
+<url>https://daddysmoke.com.ua/pechi-pod-kazan/pich-pid-kazan</url>
+<currencyId>UAH</currencyId>
+<categoryId>100064</categoryId>
+<price>15730</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/FURNACE%20UNDER%20THE%20BOILER/jpg/1pich.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/FURNACE%20UNDER%20THE%20BOILER/jpg/2pich.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/FURNACE%20UNDER%20THE%20BOILER/jpg/3pich.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/FURNACE%20UNDER%20THE%20BOILER/jpg/5pich.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/FURNACE%20UNDER%20THE%20BOILER/jpg/4pich.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Найкраще рішення для любителів юшки, плову чи шурпи. Широкі дерев’яні полиці дозволяють зручно розмістити все необхідне, що може знадобитись під час приготування. Отвір діаметром 29 см дозволяє розмістити казан, сковорідку чи WOK. У нижній частині жаровні знаходиться отвір для очищення від вугілля та сажі, а в комплекті іде совок та кочерга, що дозволяє очищити піч за лічені хвилини.&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>0</quantity_in_stock>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">1300х680х850 мм</param>
+<param name="Матеріал">сталь, дерево, скло</param>
+<param name="Вага">60 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Тип">Піч</param>
+<param name="Діаметр отвору під казан">295 мм</param>
+<param name="Товщина сталі">4 мм</param>
+<param name="Комплектація">піч, 2 бокові полиці, совок, кочерга, 4 колеса.</param></offer>
+<offer id="95" available="" in_stock="false" selling_type="r">
+<name>Чохол Daddy Smoke для мангалу-барбекю на 6 шампурів</name>
+<vendorCode>30010067</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/chehol-dlja-mangala-barbekju-na-6-shampurov</url>
+<currencyId>UAH</currencyId>
+<categoryId>100059</categoryId>
+<price>1100</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/COVER%20BBQ6/jpg/2six.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/COVER%20BBQ6/jpg/3six.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/COVER%20BBQ6/jpg/1six.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Пошитий зі щільної, водонепроникної тканини – 600 den. Чохол захистить ваш мангал від бруду, пилу, дощу та вологи. Ви без побоювань можете залишати мангал з підготовленими в ньому дровами або вугіллям під чохлом і при першій необхідності він буде готовий до використання. Потрібно буде лише зняти чохол. Як тканина так і нанесений логотип не схильні до вигорання на сонці, мають стійкість до впливу дощу.&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>0</quantity_in_stock>
+<param name="Матеріал">водонепроникна тканина</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Моделі мангалів">мангал-барбекю на 6 шампурів</param>
+<param name="Щільність">600 den</param>
+<param name="Форм фактор">повнорозмірний чохол накидного типу</param></offer>
+<offer id="96" available="true" in_stock="true" selling_type="r">
+<name>Чохол Daddy Smoke для мангалу-барбекю на 8 шампурів</name>
+<vendorCode>30010083</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/chehol-dlja-mangala-barbekju-na--shampurov</url>
+<currencyId>UAH</currencyId>
+<categoryId>100059</categoryId>
+<price>1250</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/COVER%20BBQ8/jpg/2eight.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/COVER%20BBQ8/jpg/1eight.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/COVER%20BBQ8/jpg/3eight.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Пошитий зі щільної, водонепроникної тканини – 600 den. Чохол захистить ваш мангал від бруду, пилу, дощу та вологи. Ви без побоювань можете залишати мангал з підготовленими в ньому дровами або вугіллям під чохлом і при першій необхідності він буде готовий до використання. Потрібно буде лише зняти чохол. Як тканина так і нанесений логотип не схильні до вигорання на сонці, мають стійкість до впливу дощу.&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>31</quantity_in_stock>
+<param name="Розміри (ДхШхВ), мм">1100х350х870</param>
+<param name="Матеріал">водонепроникна тканина</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Моделі мангалів">мангал-барбекю на 8 шампурів</param>
+<param name="Щільність">600 den</param>
+<param name="Форм фактор">повнорозмірний чохол накидного типу</param></offer>
+<offer id="97" available="true" in_stock="true" selling_type="r">
+<name>Чохол Daddy Smoke для стаціонарного мангалу на 12 шампурів</name>
+<vendorCode>30010065</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/chehol-dlja-stacionarnogo-mangalu-na-12-shampuriv</url>
+<currencyId>UAH</currencyId>
+<categoryId>100059</categoryId>
+<price>1300</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/COVER%20DS%2012/jpg/1stas.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/COVER%20DS%2012/jpg/2stas.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Пошитий зі щільної, водонепроникної тканини – 600 den. Чохол захистить ваш мангал від бруду, пилу, дощу та вологи. Ви без побоювань можете залишати мангал з підготовленими в ньому дровами або вугіллям під чохлом і при першій необхідності він буде готовий до використання. Потрібно буде лише зняти чохол. Як тканина так і нанесений логотип не схильні до вигорання на сонці, мають стійкість до впливу дощу.&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>70</quantity_in_stock>
+<param name="Розміри (ДхШхВ), мм">1250х350х780</param>
+<param name="Матеріал">водонепроникна тканина</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Моделі мангалів">стаціонарний мангал на 12 шампурів</param>
+<param name="Щільність">600 den</param>
+<param name="Форм фактор">повнорозмірний чохол накидного типу</param></offer>
+<offer id="98" available="" in_stock="false" selling_type="r">
+<name>Коптильня Daddy Smoke холодного та гарячого копчення</name>
+<vendorCode>30010080</vendorCode>
+<url>https://daddysmoke.com.ua/koptilni/komplekt-holodnogo-ta-garjachogo-kopchennja</url>
+<currencyId>UAH</currencyId>
+<categoryId>100060</categoryId>
+<price>36580</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/HK%20GK%20DS/jpg/1vognik.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/HK%20GK%20DS/jpg/2vognik.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/HK%20GK%20DS/12.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/HK%20GK%20DS/8.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/HK%20GK%20DS/9.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/HK%20GK%20DS/DSC_0170.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/HK%20GK%20DS/DSC_0210.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/HK%20GK%20DS/11.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/HK%20GK%20DS/10.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Смачна риба гарячого копчення чи ароматне сальце холодного копчення – все це можливо з універсальним комплектом від DADDY SMOKE. Контроль часу та температури зробить час приготування копченостей непомітним. Конструкцією коптильні передбачено як підвішування продуктів – в комплекті йде 2 прутки та 6 гачків для підвішування. Так і викладання на решітки. В комплекті з коптильнею йде димогенератор на 2,5 літри та 2 кг тріски для копчення.&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>0</quantity_in_stock>
+<param name="Місткість">130 л</param>
+<param name="Покриття">антикорозійна емаль</param>
+<param name="Розміри (ДхШхВ), мм">520х610х1200 мм</param>
+<param name="Матеріал">сталь, нержавіюча сталь</param>
+<param name="Вага">70 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Час безперервного копчення:">6-8 год</param>
+<param name="Конденсатозбірник">є</param>
+<param name="Тип копчення">холодне, гаряче, в'ялення</param>
+<param name="Товщина нержавіючої сталі">1 мм</param>
+<param name="Товщина сталі">2 мм</param>
+<param name="Комплектація">коптильна шафа, димогенератор з конденсатозбірником на 2,5 л, компресор, ТЕН – 2 кВт, блок керування, силіконові шланги, кріплення, 2 гвинти для кріплення, 2 решітки з харчової нержавіючої сталі, 6 гачків для підвішування, піддон для збору жиру, вентилятор</param></offer>
+<offer id="99" available="true" in_stock="true" selling_type="r">
+<name>Електрична коптильня Daddy Smoke гарячого копчення</name>
+<vendorCode>30010098</vendorCode>
+<url>https://daddysmoke.com.ua/koptilni/elektrichna-koptilnja-garjachogo-kopchennja</url>
+<currencyId>UAH</currencyId>
+<categoryId>100060</categoryId>
+<price>20110</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/ELECTRIC%20SMOKE/jpg/2zharkoe.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/ELECTRIC%20SMOKE/jpg/4zharkoe.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/ELECTRIC%20SMOKE/jpg/3zharkoe.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/ELECTRIC%20SMOKE/4.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/ELECTRIC%20SMOKE/5.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/ELECTRIC%20SMOKE/6.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/ELECTRIC%20SMOKE/7.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/ELECTRIC%20SMOKE/jpg/1zharkoe.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Компактний розмір ззовні та достатній об’єм всередині коптильні дозволить приготувати смачненьке на велику компанію. Смаколики гарячого копчення в домашніх умовах можна готувати хоч кожного дня, а не тільки до свят. А електричний блок керування значно спростить цей процес. Температуру можна регулювати від 30 до 120°C. Всередині коптильня виконана з харчової нержавіючої сталі, що продовжить термін експлуатації та спрастить процес очищення. Встановлений в коптильні конвекційний вентилятор дозволяє рівномірно розподіляти дим в камері. Слід враховувати, що при включеному вентиляторі тріска тліє повільніше і це дозволяє уникнути сильного утворення кіптяви.&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>94</quantity_in_stock>
+<param name="Місткість">41 л</param>
+<param name="Покриття">антикорозійна емаль</param>
+<param name="Розміри (ДхШхВ), мм">380х540х920 мм</param>
+<param name="Матеріал">сталь, нержавіюча сталь</param>
+<param name="Вага">45 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Конденсатозбірник">є</param>
+<param name="Тип копчення">гаряче</param>
+<param name="Товщина нержавіючої сталі">1 мм</param>
+<param name="Товщина сталі">2 мм</param>
+<param name="Комплектація">Шафа коптильна, решітки з харчової нержавіючої сталі - 2шт, піддон для тріски, піддон для збору конденсату - 2шт, прутки для підвішування на гачки - 2шт</param></offer>
+<offer id="100" available="" in_stock="false" selling_type="r">
+<name>Коптильня Daddy Smoke холодного копчення з в'яленням</name>
+<vendorCode>30010077</vendorCode>
+<url>https://daddysmoke.com.ua/koptilni/komplekt-holodnogo-kopchennja-z-v%27jalennjam</url>
+<currencyId>UAH</currencyId>
+<categoryId>100060</categoryId>
+<price>18380</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/HK%20DS%20with%20Vyalka/jpg/1vyal.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/HK%20DS%20with%20Vyalka/jpg/5vyal.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/HK%20DS%20with%20Vyalka/jpg/2vyal.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/HK%20DS%20with%20Vyalka/jpg/3vyal.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/HK%20DS%20with%20Vyalka/jpg/4vyal.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;За допомогою функції в’ялення ви зможете підготувати м’ясо та рибу до копчення найкращим чином. Зручний блок керування дозволить встановити час та температуру відповідно рецепту, а через скло ви будете спостерігати результат, не зупиняючи процес копчення. В комплекті з коптильнею йде димогенератор на 2,5 літри, 2 прутки для підвішування, 6 гачків та 2 кг тріски для копчення.&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>0</quantity_in_stock>
+<param name="Місткість">до 20 кг</param>
+<param name="Покриття">антикорозійна емаль</param>
+<param name="Розміри (ДхШхВ), мм">600х450х1200 мм</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">34 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Час безперервного копчення:">6-8 год</param>
+<param name="Конденсатозбірник">є</param>
+<param name="Тип копчення">холодне</param>
+<param name="Товщина сталі">1,5 мм</param>
+<param name="Комплектація">коптильна шафа, димогенератор з конденсатозбірником на 2,5 л, компресор, силіконові шланги, кріплення, 2 гвинти для кріплення, 2 решітки з харчової нержавіючої сталі, 6 гачків для підвішування, блок керування, вентилятор.</param></offer>
+<offer id="101" available="" in_stock="false" selling_type="r">
+<name>Коптильня Daddy Smoke холодного копчення (100х48х45)</name>
+<vendorCode>30010076</vendorCode>
+<url>https://daddysmoke.com.ua/koptilni/komplekt-holodnogo-kopchennja--100h-</url>
+<currencyId>UAH</currencyId>
+<categoryId>100060</categoryId>
+<price>10930</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/HK%20DS%20100-48-45/jpg/1freeze.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/HK%20DS%20100-48-45/jpg/2freeze.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Об’єм коптильної шафи чудово підійде для любителів холодного копчення. З таким комплектом ви зможете балувати себе копченостями постійно. Зручне розміщення решіток дозволить розмістити до 10 кг продуктів. В комплек входить коптильна шафа, димогенератор з конденсатозбірником на 2,5 л, компресор, силіконові шланги, болти для кріплення, решітки з харчової нержавіючої сталі. Конденсатозбірник не дозволяє трісці вбирати зайву вологу, утворену внаслідок різниці температур в димогенераторі ті коптильній шафі.&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>0</quantity_in_stock>
+<param name="Місткість">до 20 кг</param>
+<param name="Покриття">антикорозійна емаль</param>
+<param name="Розміри (ДхШхВ), мм">450х480х1200 мм</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">32 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Час безперервного копчення:">6-8 год</param>
+<param name="Конденсатозбірник">є</param>
+<param name="Тип копчення">холодне</param>
+<param name="Товщина сталі">1,5 мм</param>
+<param name="Комплектація">коптильна шафа, димогенератор з конденсатозбірником на 2,5 л, компресор, силіконові шланги, кріплення, 2 гвинти для кріплення, 2 решітки з харчової нержавіючої сталі.</param></offer>
+<offer id="102" available="" in_stock="false" selling_type="r">
+<name>Коптильня Daddy Smoke холодного копчення (66х38х31)</name>
+<vendorCode>30010075</vendorCode>
+<url>https://daddysmoke.com.ua/koptilni/komplekt-holodnogo-kopchennja--66h38h31-</url>
+<currencyId>UAH</currencyId>
+<categoryId>100060</categoryId>
+<price>7880</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/HK%20DS%2066-38-31/jpg/166.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/HK%20DS%2066-38-31/jpg/366.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/HK%20DS%2066-38-31/jpg/266.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/HK%20DS%2066-38-31/jpg/466.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;З комплектом холодного копчення ви зможете приготувати улюблені копченості. В комплекті йде все необхідне для приготування смачної рибки, м’яса, сиру чи фруктів. Невеликі габаритні розміри дозволять розмістити коптильню на терасі чи в гаражі. В комплек входить коптильна шафа, димогенератор з конденсатозбірником на 2,5 л, компресор, силіконові шланги, болти для кріплення, решітки з харчової нержавіючої сталі. &lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>0</quantity_in_stock>
+<param name="Місткість">до 10 кг</param>
+<param name="Покриття">антикорозійна емаль</param>
+<param name="Розміри (ДхШхВ), мм">800х380х310 мм</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">23 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Конденсатозбірник">є</param>
+<param name="Тип копчення">холодне</param>
+<param name="Товщина сталі">1,5 мм</param>
+<param name="Комплектація">коптильна шафа, димогенератор з конденсатозбірником на 2,5 л, компресор, силіконові шланги, кріплення, 2 гвинти для кріплення, 2 решітки з харчової нержавіючої сталі.</param></offer>
+<offer id="105" available="true" in_stock="true" selling_type="r">
+<name>Димогенератор Daddy Smoke з конденсатозбірником</name>
+<vendorCode>30010072</vendorCode>
+<url>https://daddysmoke.com.ua/dimogeneratori/dimogenerator-z-kondensatozbirnikom</url>
+<currencyId>UAH</currencyId>
+<categoryId>100065</categoryId>
+<price>3800</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DSB/jpg/3blackk.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DSB/jpg/4blackk.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DSB/jpg/2blackk.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DSB/jpg/1blackk.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Димогенератор дасть вам можливість приготувати продукти холодного та гарячого копчення навіть за відсутності професійної коптильні. Як коптильню шафу до димогенератора можна використовувати не тільки коптильню, а і старий холодильник чи бочку. Конструкція димогенератора абсолютно проста у використанні. Процес збірки займе лічені хвилини. В комплекті йде покрокова інструкція по збірці та все, що знадобиться.&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>20</quantity_in_stock>
+<param name="Покриття">жаростійка фарба</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">5,5 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Конденсатозбірник">є</param>
+<param name="Об'єм">2,5 л</param>
+<param name="Розміри колби">350х90 мм</param>
+<param name="Тип копчення">холодне, гаряче</param>
+<param name="Товщина стінок">3 мм</param>
+<param name="Комплектація">димогенератор, компресор, конденсатозбірник, кріплення,  силіконові шланги, щітка для очищення, комплект для збірки.</param></offer>
+<offer id="106" available="true" in_stock="true" selling_type="r">
+<name>Димогенератор Daddy Smoke з конденсатозбірником з нержавіючої сталі</name>
+<vendorCode>30010074</vendorCode>
+<url>https://daddysmoke.com.ua/dimogeneratori/dimogenerator-z-kondensatozbirnikom-z-nerzhavijucho%D1%97-stali</url>
+<currencyId>UAH</currencyId>
+<categoryId>100065</categoryId>
+<price>4800</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DSB%20nerj/jpg/4nerzhaviychka.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DSB%20nerj/jpg/2nerzhaviychka.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DSB%20nerj/jpg/1nerzhaviychka.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DSB%20nerj/jpg/3nerzhaviychka.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/DSB%20nerj/jpg/5nerzhaviychka.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Виконаний димогенератор з нержавіючої сталі, що при належному догляді та використанні дозволить користуватись приладом дуже довгий час. Димогенератор дасть вам можливість приготувати продукти холодного та гарячого копчення навіть за відсутності професійної коптильні. Конструкція димогенератора абсолютно проста у використанні. Процес збірки займе лічені хвилини. В комплекті йде покрокова інструкція по збірці та все, що знадобиться.&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>33</quantity_in_stock>
+<param name="Матеріал">сталь</param>
+<param name="Вага">5 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Конденсатозбірник">є</param>
+<param name="Об'єм">2,5 л</param>
+<param name="Розміри колби">350х90 мм</param>
+<param name="Тип копчення">холодне, гаряче</param>
+<param name="Товщина стінок">2 мм</param>
+<param name="Комплектація">димогенератор, компресор, конденсатозбірник, кріплення,  силіконові шланги, щітка для очищення, комплект для збірки.</param></offer>
+<offer id="107" available="true" in_stock="true" selling_type="r">
+<name>Тріска для копчення Daddy Smoke вільха</name>
+<vendorCode>30030058</vendorCode>
+<url>https://daddysmoke.com.ua/triska-triska/triska-vilha</url>
+<currencyId>UAH</currencyId>
+<categoryId>100066</categoryId>
+<price>120</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/Vilha/jpg/2024/vilka.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/Vilha/jpg/2024/maket.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/Vilha/jpg/2024/shepa.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Тріска для копчення від Daddy Smoke виготовляється з деревини вищого сорту. Підходить для використання у коптильних шафах, димогенераторах та ємностях для тріски на грилях. &lt;/p&gt; &lt;p&gt;Кожен вид деревини особливий і тому розкриває смак страви по різному. Ми підібрали комбінації, які найкраще смакуватимуть. &lt;/p&gt; &lt;p&gt;Для кращої передачі аромату рекомендуємо перед застосуванням замочити тріску на 30 хв у холодній воді та віджати перед початком приготування.&lt;/p&gt;</description>
+<quantity_in_stock>341</quantity_in_stock>
+<param name="Вага">1кг</param>
+<param name="Вологість">14%</param>
+<param name="Фракція">6-12 mm</param>
+<param name="Деревина">вільха</param>
+<param name="Тип копчення">холодне, гаряче</param></offer>
+<offer id="108" available="true" in_stock="true" selling_type="r">
+<name>Тріска для копчення Daddy Smoke бук</name>
+<vendorCode>30030059</vendorCode>
+<url>https://daddysmoke.com.ua/triska-triska/triska-bukova</url>
+<currencyId>UAH</currencyId>
+<categoryId>100066</categoryId>
+<price>115</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/Buk/jpg/2025/buk.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/Buk/jpg/2025/etiketka.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/Buk/jpg/2025/shepa.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Тріска для копчення від Daddy Smoke виготовляється з деревини вищого сорту. Підходить для використання у коптильних шафах, димогенераторах та ємностях для тріски на грилях. &lt;/p&gt; &lt;p&gt;Кожен вид деревини особливий і тому розкриває смак страви по різному. Ми підібрали комбінації, які найкраще смакуватимуть. &lt;/p&gt; &lt;p&gt;Для кращої передачі аромату рекомендуємо перед застосуванням замочити тріску на 30 хв у холодній воді та віджати перед початком приготування.&lt;/p&gt;</description>
+<quantity_in_stock>870</quantity_in_stock>
+<param name="Вага">1кг</param>
+<param name="Вологість">14%</param>
+<param name="Фракція">6-12 мм</param>
+<param name="Деревина">бук</param>
+<param name="Тип копчення">холодне, гаряче</param></offer>
+<offer id="109" available="true" in_stock="true" selling_type="r">
+<name>Тріска для копчення Daddy Smoke дуб</name>
+<vendorCode>30030060</vendorCode>
+<url>https://daddysmoke.com.ua/triska-triska/triska-dubova</url>
+<currencyId>UAH</currencyId>
+<categoryId>100066</categoryId>
+<price>125</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/Dub/jpg/2025/dybka.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/Dub/jpg/2025/etiketka.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/Dub/jpg/2025/shepa.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Тріска для копчення від Daddy Smoke виготовляється з деревини вищого сорту. Підходить для використання у коптильних шафах, димогенераторах та ємностях для тріски на грилях. &lt;/p&gt; &lt;p&gt;Кожен вид деревини особливий і тому розкриває смак страви по різному. Ми підібрали комбінації, які найкраще смакуватимуть. &lt;/p&gt; &lt;p&gt;Для кращої передачі аромату рекомендуємо перед застосуванням замочити тріску на 30 хв у холодній воді та віджати перед початком приготування.&lt;/p&gt;</description>
+<quantity_in_stock>873</quantity_in_stock>
+<param name="Вага">1кг</param>
+<param name="Вологість">14%</param>
+<param name="Фракція">6-12 мм</param>
+<param name="Деревина">дуб</param>
+<param name="Тип копчення">холодне, гаряче</param></offer>
+<offer id="110" available="" in_stock="false" selling_type="r">
+<name>Тріска для копчення Daddy Smoke черешня</name>
+<vendorCode>30030061</vendorCode>
+<url>https://daddysmoke.com.ua/triska-triska/triska-chereshneva</url>
+<currencyId>UAH</currencyId>
+<categoryId>100066</categoryId>
+<price>69</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/Chereshnya/jpg/2025/chereshcka.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/Chereshnya/jpg/2025/pakuvannia.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/Chereshnya/jpg/2025/shepa.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;За допомогою тріски ви можете надати стравам приємного аромату копченостей та приготувати страви гарячого копчення в грилі, смокері чи в мангалі-барбекю.&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>0</quantity_in_stock>
+<param name="Вага">1кг</param>
+<param name="Вологість">14%</param>
+<param name="Фракція">6-12 мм</param>
+<param name="Деревина">черешня</param>
+<param name="Тип копчення">холодне, гаряче</param></offer>
+<offer id="111" available="" in_stock="false" selling_type="r">
+<name>Тріска для копчення Daddy Smoke яблуня</name>
+<vendorCode>30030062</vendorCode>
+<url>https://daddysmoke.com.ua/triska-triska/triska-jabluneva</url>
+<currencyId>UAH</currencyId>
+<categoryId>100066</categoryId>
+<price>69</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/Apple/jpg/2025/apple.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/Apple/jpg/2025/etiketka.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/Apple/jpg/2025/shepa.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Тріска для копчення від Daddy Smoke виготовляється з деревини вищого сорту. Підходить для використання у коптильних шафах, димогенераторах та ємностях для тріски на грилях. &lt;/p&gt; &lt;p&gt;Кожен вид деревини особливий і тому розкриває смак страви по різному. Ми підібрали комбінації, які найкраще смакуватимуть. &lt;/p&gt; &lt;p&gt;Для кращої передачі аромату рекомендуємо перед застосуванням замочити тріску на 30 хв у холодній воді та віджати перед початком приготування.&lt;/p&gt;</description>
+<quantity_in_stock>0</quantity_in_stock>
+<param name="Вага">1кг</param>
+<param name="Вологість">14%</param>
+<param name="Фракція">6-12 мм</param>
+<param name="Деревина">яблуня</param>
+<param name="Тип копчення">холодне, гаряче</param></offer>
+<offer id="112" available="true" in_stock="true" selling_type="r">
+<name>Жаростійка рукавиця Daddy Smoke для BBQ ромб</name>
+<vendorCode>30030055</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/zharkostojkaja-varezhka-dlja-bbq</url>
+<currencyId>UAH</currencyId>
+<categoryId>100061</categoryId>
+<price>840</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/RHOMB%20GLOVES/jpg/rukavysia_romb.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/GLOVES%20DIAGONAL/jpg/2perch.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Якщо ви часто готуєте то вам точно знайоме питання: «Чим зняти гарячу решітку». У нас є відповідь!&lt;/p&gt; &lt;p&gt;Надівши на руку рукавичку, ви можете зняти з мангалу або сковорідки м'ясо/рибу/овочі не боячись обпекти руки. Пошита з жаростійкої тканини Велес зі 100% бавовни жаростійка рукавиця від Daddy Smoke захистить ваші руки від небажаних опіків. Всередині рукавиці є утеплювач Slimtex та підкладка з віскози. Має зручну петельку для зберігання .&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>962</quantity_in_stock>
+<param name="Матеріал">жаростійка тканина - велес (100% бавовна)</param>
+<param name="Гарантія">14 днів</param>
+<param name="Утеплювач">slimtex</param>
+<param name="Підкладка">віскоза</param></offer>
+<offer id="113" available="true" in_stock="true" selling_type="r">
+<name>Жаростійка рукавиця Daddy Smoke для BBQ діагональ</name>
+<vendorCode>30030054</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/zharkostojkaja-varezhka-dlja-bbq-diagonal</url>
+<currencyId>UAH</currencyId>
+<categoryId>100061</categoryId>
+<price>840</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/GLOVES%20DIAGONAL/jpg/rukavysia_diagonal.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/GLOVES%20DIAGONAL/jpg/2perch.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Якщо ви часто готуєте то вам точно знайоме питання: «Чим зняти гарячу решітку». У нас є відповідь!&lt;/p&gt; &lt;p&gt;Надівши на руку рукавичку, ви можете зняти з мангалу або сковорідки м'ясо/рибу/овочі не боячись обпекти руки. Пошита з жаростійкої тканини Велес зі 100% бавовни жаростійка рукавиця від Daddy Smoke захистить ваші руки від небажаних опіків. Всередині рукавиці є утеплювач Slimtex та підкладка з віскози. Має зручну петельку для зберігання .&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>778</quantity_in_stock>
+<param name="Матеріал">жаростійка тканина - велес (100% бавовна)</param>
+<param name="Гарантія">14 днів</param>
+<param name="Утеплювач">slimtex</param>
+<param name="Підкладка">віскоза</param></offer>
+<offer id="114" available="true" in_stock="true" selling_type="r">
+<name>Мангал-барбекю на 12 шампурів</name>
+<vendorCode>30010039</vendorCode>
+<url>https://daddysmoke.com.ua/mangali/mangal-barbekju-na-12-shampuriv</url>
+<currencyId>UAH</currencyId>
+<categoryId>100059</categoryId>
+<price>12100</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BBQ%2012/jpg/2024/7.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BBQ%2012/jpg/2024/8.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BBQ%2012/jpg/2024/10.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BBQ%2012/jpg/2024/11.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BBQ%2012/jpg/2024/14.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BBQ%2012/jpg/2024/DSC_0762-22.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BBQ%2012/jpg/2024/12.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/BBQ%2012/jpg/2024/13.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;Мангал барбекю від Daddy Smoke на 12 шампурів — чудове та надійне рішення для тих, хто хоче якісний гриль-барбекю та не готовий смажити «на кирпичах». &lt;/span&gt; &lt;/p&gt; &lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt; &lt;br&gt; &lt;/span&gt; &lt;/p&gt; &lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;Барбекю – це 3 в 1 для будь-яких ваших страв. Можна готувати: &lt;/span&gt; &lt;/p&gt; &lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;• &lt;/span&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;на шампурах (розрахований на 12 штук)&lt;/span&gt; &lt;/p&gt; &lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;• &lt;/span&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;на решітці гриль &lt;/span&gt; &lt;/p&gt; &lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;• &lt;/span&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;підсипати тріску, закрити кришку та додати стравам димного аромату&lt;/span&gt; &lt;/p&gt; &lt;p&gt; &lt;br&gt; &lt;/p&gt; &lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;Мангали від Daddy Smoke — це серійне виробництво з продуманими конструкторськими рішеннями.&lt;/span&gt; &lt;/p&gt; &lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;Мангал виготовлений зі сталі 3 мм та має технологічні ребра жорсткості. Покритий &lt;/span&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;австрійською жаростійкою фарбою «Thermodur 600-ASS BBQ».&lt;/span&gt; &lt;/p&gt; &lt;p&gt; &lt;br&gt; &lt;/p&gt; &lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;Нашими мангалами користуються заклади громадського харчування впродовж 3-5 років. І на яких кожного дня смажать понад 10 кілограмів продуктів. Тому гарантовано покупка гриля Daddy Smoke – не на один сезон. &lt;/span&gt; &lt;/p&gt; &lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt; &lt;br&gt; &lt;/span&gt; &lt;/p&gt; &lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;Для зручності використання є додаткові місця для зберігання: дві бокові полиці та одна внизу для вугілля або всього, що треба мати під рукою. А також на бокових полицях є спеціальні кріплення для шампурів та інструментів. Також гриль має колеса і його дуже легко переміщувати ділянкою. В комплекті до гриля — решітка з ручками, виготовлена із нержавіючої харчової сталі.&lt;/span&gt; &lt;/p&gt; &lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt; &lt;br&gt; &lt;/span&gt; &lt;/p&gt; &lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;Гриль приїжджає до вас в розібраному вигляді, у брендовій коробці. У комплекті є все необхідне для його складання: деталі, інструменти, інструкція. &lt;/span&gt; &lt;/p&gt; &lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt; &lt;br&gt; &lt;/span&gt; &lt;/p&gt; &lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;Обирайте найкраще, купуйте мангал від Daddy Smoke!&lt;/span&gt; &lt;/p&gt;</description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Місткість">12 шампурів</param>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">1240х350х995 мм</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">34 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Розмір робочої поверхні гриля, мм">680х310</param>
+<param name="Тип мангалу">Стаціонарний</param>
+<param name="Товщина сталі">3 мм</param>
+<param name="Комплектація">мангал, полиця для інвентарю, 2 бокові полиці, зольник, решітка гриль з харчової нержавіючої сталі, 2 колеса.</param></offer>
+<offer id="116" available="true" in_stock="true" selling_type="r">
+<name>Кухарський фартух Daddy Smoke із тканини чорний</name>
+<vendorCode>30030035</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/povarskij-fartuk-iz-tkani-chernij</url>
+<currencyId>UAH</currencyId>
+<categoryId>100061</categoryId>
+<price>1100</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/FABRIC%20COOK%27S%20APRON%20BLACK/jpg/3chorniyy.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/FABRIC%20COOK%27S%20APRON%20BLACK/jpg/2chorniyy.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/FABRIC%20COOK%27S%20APRON%20BLACK/jpg/1chorniyy.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/FABRIC%20COOK%27S%20APRON%20BLACK/jpg/4chorniyy.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/FABRIC%20COOK%27S%20APRON%20BLACK/jpg/5chorniyy.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/FABRIC%20COOK%27S%20APRON%20BLACK/jpg/6chorniyy.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/FABRIC%20COOK%27S%20APRON%20BLACK/jpg/8chorniyy.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/FABRIC%20COOK%27S%20APRON%20BLACK/jpg/7chorniyy.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Легка та, в той самий час, щільна тканина буде непомітною під час приготування їжі. Фартух захистить вас від небажаних жирних плям на одязі та з легкістю відпирається від забруднень. Зручна та якісна фурнітура робить фартух надзвичайно зручним та практичним. Зручні лямки дозволяють регулювати розмір індивідуально. &lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>23</quantity_in_stock>
+<param name="Матеріал">шкіра, тканина</param>
+<param name="Гарантія">1 місяць</param>
+<param name="Розмір">s-m</param>
+<param name="Переваги">3 кишені, регульована довжина шлейок</param>
+<param name="Фурнітура">нержавіюча сталь</param>
+<param name="Кольори">чорний, бежевий</param></offer>
+<offer id="192" available="" in_stock="false" selling_type="r">
+<name>Чохол на BBQ Desk Daddy Smoke на 12 шампурів </name>
+<vendorCode>30030056</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/chehol-na-bbq-desk-daddy-smoke-na-12-shampurov-</url>
+<currencyId>UAH</currencyId>
+<categoryId>100059</categoryId>
+<price>1500</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/COVER%20Desk%20BBQ12/jpg/2desk.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/COVER%20Desk%20BBQ12/jpg/1desk.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Пошитий зі щільної, водонепроникної тканини – 600 den. Чохол захистить ваш мангал від бруду, пилу, дощу та вологи. Ви без побоювань можете залишати мангал з підготовленими в ньому дровами або вугіллям під чохлом і при першій необхідності він буде готовий до використання. Потрібно буде лише зняти чохол. Як тканина так і нанесений логотип не схильні до вигорання на сонці, мають стійкість до впливу дощу.&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>0</quantity_in_stock>
+<param name="Розміри (ДхШхВ), мм">1210х710х1380</param>
+<param name="Матеріал">водонепроникна тканина</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Щільність">600 den</param>
+<param name="Форм фактор">повнорозмірний чохол накидного типу</param>
+<param name="Модель мангалу">BBQ Desk Daddy Smoke на 12 шампурів</param></offer>
+<offer id="193" available="true" in_stock="true" selling_type="r">
+<name>Чохол Daddy Smoke для гриля-барбекю Brooklyn Big </name>
+<vendorCode>30030063</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/chehol-dlja-grilja-barbekju-brooklyn-big</url>
+<currencyId>UAH</currencyId>
+<categoryId>100072</categoryId>
+<price>1400</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/Cover%20Brooklyn%20Big/jpg/1brooklyn.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/Cover%20Brooklyn%20Big/jpg/2brooklyn.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Пошитий зі щільної, водонепроникної тканини – 600 den. &lt;/p&gt; &lt;p&gt;Чохол захистить ваш мангал від бруду, пилу, дощу та вологи. Ви без побоювань можете залишати мангал з підготовленими в ньому дровами або вугіллям під чохлом і при першій необхідності він буде готовий до використання. Потрібно буде лише зняти чохол. Як тканина так і нанесений логотип не схильні до вигорання на сонці, мають стійкість до впливу дощу. &lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>70</quantity_in_stock>
+<param name="Розміри (ДхШхВ), мм">1250х440х950</param>
+<param name="Матеріал">водонепроникна тканина</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Моделі мангалів">Brooklyn big</param>
+<param name="Щільність">600 den</param>
+<param name="Форм фактор">повнорозмірний чохол накидного типу</param></offer>
+<offer id="194" available="" in_stock="false" selling_type="r">
+<name>Фартух брендований Daddy Smoke</name>
+<vendorCode>30030066</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/-fartuk-brendirovannij</url>
+<currencyId>UAH</currencyId>
+<categoryId>100061</categoryId>
+<price>1200</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/The%20apron%20is%20branded/jpg/5_fartukh.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/The%20apron%20is%20branded/jpg/6_fartukh.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/The%20apron%20is%20branded/jpg/1_fartukh.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/The%20apron%20is%20branded/jpg/3_fartukh.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/The%20apron%20is%20branded/jpg/2_fartukh.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/The%20apron%20is%20branded/jpg/4_fartukh.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Лімітована лінійка брендованих фартухів DADDY SMOKE. Легка та, в той самий час, щільна тканина буде непомітною під час приготування їжі. Стильна та якісна фурнітура робить фартух надзвичайно зручним та практичним. Зручні лямки дозволяють регулювати розмір індивідуально. Фартух захистить вас від небажаних жирних плям на одязі та з легкістю відпирається від забруднень. 3 кишені дозволяють покласти рукавички, рушник чи аксесуар, який завжди потрібен під рукою.&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>0</quantity_in_stock>
+<param name="Матеріал">шкіра, тканина, термоперенесення</param>
+<param name="Гарантія">1 місяць</param>
+<param name="Розмір">s-m</param>
+<param name="Переваги">3 кишені, регульована довжина шлейок</param>
+<param name="Фурнітура">нержавіюча сталь</param>
+<param name="Кольори">чорний</param></offer>
+<offer id="195" available="true" in_stock="true" selling_type="r">
+<name>Кепка брендована Daddy Smoke</name>
+<vendorCode>30030067</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/kepka-brendirovannaja</url>
+<currencyId>UAH</currencyId>
+<categoryId>100061</categoryId>
+<price>556</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/CAP%20brended/jpg/4kepka.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/CAP%20brended/jpg/1kepka.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/CAP%20brended/jpg/2kepka.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/CAP%20brended/jpg/3kepka.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Кепка Daddy Smoke – відмінний аксесуар для відпочинку та подорожей. Головною особливістю цієї кепки є логотип. Нанесений за допомогою термоперенесення – він не вигорає на сонці. Розмір регулюється (55-60 см) ремінцем на застібці-кліпсі з металу.&lt;br&gt; &lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>0</quantity_in_stock>
+<param name="Матеріал">бавовна, термоперенесення</param>
+<param name="Гарантія">1 місяць</param>
+<param name="Розмір">універсальний (55-60 см)</param>
+<param name="Колір">чорний</param>
+<param name="Фурнітура">нержавіюча сталь</param></offer>
+<offer id="213" available="true" in_stock="true" selling_type="r">
+<name>Гачки Daddy Smoke для підвішування продуктів в коптильню</name>
+<vendorCode>30010081</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/krjuchki-dlja-podveshivanija-produktov-v-koptilne</url>
+<currencyId>UAH</currencyId>
+<categoryId>100060</categoryId>
+<price>150</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/gachku/jpg/2_gachki.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/gachku/jpg/1_gachki.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Гачки для підвішування м’яса, риби чи ковбаси в коптильню. Якісна харчова нержавіюча сталь гарантує довгий термін експлуатації та зручне використання. Сталь стійка до корозії та поглинає смаки і запахи.  S-подібна конструкція гачка призначена для ефективного використання простору та безпечного підвішування продуктів у коптильні, забезпечуючи їх рівномірне прокопчення та насичений смак копченості.&lt;br&gt; &lt;/p&gt;</description>
+<quantity_in_stock>20</quantity_in_stock>
+<param name="Матеріал">харчова нержавіюча сталь</param>
+<param name="Розмір">70х45х3мм</param>
+<param name="Кількість в комплекті">10шт</param>
+<param name="Товщина сталі">3мм</param></offer>
+<offer id="250" available="true" in_stock="true" selling_type="r">
+<name>Шкіряний фартух Daddy Smoke бурий</name>
+<vendorCode>30030038</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/kozhanij-fartuk-burij</url>
+<currencyId>UAH</currencyId>
+<categoryId>100061</categoryId>
+<price>5400</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/fart_burij/jpg/1buriy.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/fart_burij/jpg/5buriy.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/fart_burij/jpg/3buriy.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/fart_burij/jpg/2buriy.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/fart_burij/DSC_0019.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/fart_burij/jpg/6buriy.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Високоякісна шкіра великої рогатої худоби, з нанесенням воскового покриття – еластична та надзвичайно приємна на відчуття. Зручна та якісна фурнітура робить фартух надзвичайно зручним та практичним.  Зручні лямки дозволяють регулювати розмір індивідуально. &lt;/p&gt; &lt;p&gt;Колір натуральної шкіри може несуттєво відрізнятися відтінком від того, що на фото, та мати потертості.&lt;br&gt; &lt;/p&gt; &lt;p&gt;Кольори: чорний, бурий, світло-коричневий&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Матеріал">Шкіра</param>
+<param name="Гарантія">1 місяць</param>
+<param name="Розмір">s-l</param>
+<param name="Переваги">2 кишені, регульована довжина шлейок</param>
+<param name="Колір">бурий</param>
+<param name="Фурнітура">нержавіюча сталь</param></offer>
+<offer id="316" available="true" in_stock="true" selling_type="r">
+<name>Чохол Daddy Smoke на смокер Теxas</name>
+<vendorCode>30030017</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/chehol-na-smoker-texas</url>
+<currencyId>UAH</currencyId>
+<categoryId>100072</categoryId>
+<price>1800</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/COVER%20smoker/jpg/1texa.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/COVER%20smoker/jpg/2texa.png</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Пошитий зі щільної, водонепроникної тканини – 600 den. Чохол захистить ваш мангал від бруду, пилу, дощу та вологи. Ви без побоювань можете залишати мангал з підготовленими в ньому дровами або вугіллям під чохлом і при першій необхідності він буде готовий до використання. Потрібно буде лише зняти чохол. Як тканина так і нанесений логотип не схильні до вигорання на сонці, мають стійкість до впливу дощу.&lt;/p&gt; &lt;div&gt; &lt;br&gt; &lt;/div&gt;</description>
+<quantity_in_stock>99</quantity_in_stock>
+<param name="Матеріал">водонепроникна тканина</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Моделі мангалів">Смокер Теxas</param>
+<param name="Щільність">600 den</param>
+<param name="Форм фактор">повнорозмірний чохол накидного типу</param></offer>
+<offer id="448" available="true" in_stock="true" selling_type="r">
+<name>Набір “Arizona” для каміна та грилю: кочерга, совок, щітка</name>
+<vendorCode>30030107</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/nabor--arizona</url>
+<currencyId>UAH</currencyId>
+<categoryId>100061</categoryId>
+<price>1750</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/arizona/4.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/arizona/5.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;З набором для мангала, грилю чи каміну "Arizona" кожен вечір стає особливим. Він ідеально підходить як для гриля, так і для каміна. Зручна ручка, дозволить пересувати підставку, як вам зручно, а стильні аксесуари доповнять ваш інтер’єр. &lt;/span&gt; &lt;/p&gt; &lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;В наборі: &lt;/span&gt; &lt;/p&gt; &lt;p&gt; &lt;span id="docs-internal-guid-f36dee70-7fff-02ed-a43d-5e038401d6ca"&gt; &lt;/span&gt; &lt;/p&gt; &lt;ul style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"&gt; &lt;li dir="ltr" style="list-style-type: disc; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;" aria-level="1"&gt; &lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" role="presentation"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;зручна підставка для аксесуарів,&lt;/span&gt; &lt;/p&gt; &lt;/li&gt; &lt;li dir="ltr" style="list-style-type: disc; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;" aria-level="1"&gt; &lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" role="presentation"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;совок;&lt;/span&gt; &lt;/p&gt; &lt;/li&gt; &lt;li dir="ltr" style="list-style-type: disc; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;" aria-level="1"&gt; &lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" role="presentation"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;щітка для прибирання золи;&lt;/span&gt; &lt;/p&gt; &lt;/li&gt; &lt;li dir="ltr" style="list-style-type: disc; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;" aria-level="1"&gt; &lt;p dir="ltr" style="line-height: 1.38; margin-top: 0pt; margin-bottom: 0pt;" role="presentation"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;кочерга.&lt;/span&gt; &lt;/p&gt; &lt;/li&gt; &lt;/ul&gt;</description>
+<quantity_in_stock>10</quantity_in_stock>
+<param name="Зовнішні габарити">170х600х240</param>
+<param name="Товщина сталі">2 мм</param></offer>
+<offer id="449" available="" in_stock="false" selling_type="r">
+<name>Набір “Montana”  для каміна та грилю: кочерга, совок, щітка</name>
+<vendorCode>30030106</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/nabor_montana_kocherga_sovok_shhetka</url>
+<currencyId>UAH</currencyId>
+<categoryId>100061</categoryId>
+<price>1350</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/Montana/2.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/Montana/1.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;Набір для мангала, грилю чи каміну “Montana” – це практичний та зручний аксесуар для організації та зберігання камінного інструменту. Його головне призначення полягає в забезпеченні зручного доступу до всіх необхідних інструментів під час обслуговування мангала, грилю, каміну або пічки.&lt;/span&gt; &lt;/p&gt; &lt;p&gt; &lt;span id="docs-internal-guid-3e6eef0e-7fff-b781-d8bd-b11b2bf1f41f"&gt; &lt;/span&gt; &lt;/p&gt; &lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;Цей тримач виготовлений з високоякісного та вогнестійкого матеріалу, такого як кована сталь, що робить його дуже міцним і надійним. Він має компактну конструкцію зі спеціальними кріпленнями для вішання кожного інструменту окремо.&lt;/span&gt; &lt;/p&gt;</description>
+<quantity_in_stock>0</quantity_in_stock>
+<param name="Вага">3кг</param>
+<param name="Зовнішні габарити">175х250х635</param>
+<param name="Комплектація">підставка, совок, кочерга, щітка</param></offer>
+<offer id="450" available="true" in_stock="true" selling_type="r">
+<name>Набір “Indiana” для каміна та грилю: кочерга, совок, щітка</name>
+<vendorCode>30030105</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/nabor_dlja_mangala_grilja_kamina_indiana</url>
+<currencyId>UAH</currencyId>
+<categoryId>100061</categoryId>
+<price>3100</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/Indiana/3.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/Indiana/6.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;Набір для мангала, грилю, барбекю “Indiana” - це стильний, практичний та зручний аксесуар для організації та зберігання камінного інструменту. Його головне призначення полягає в забезпеченні зручного доступу до всіх необхідних інструментів під час прибирання мангала, гриля, барбекю або каміну.&lt;/span&gt; &lt;/p&gt; &lt;p&gt; &lt;span id="docs-internal-guid-22410552-7fff-4efa-2904-c4790a9dc187"&gt; &lt;/span&gt; &lt;/p&gt; &lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;Цей тримач виготовлений з високоякісного та вогнестійкого матеріалу, такого як кована сталь, що робить його дуже міцним і надійним. Він має компактну конструкцію зі спеціальними кріпленнями для вішання кожного інструменту окремо, а також стильний дизайн та зручну ручку.&lt;/span&gt; &lt;/p&gt;</description>
+<quantity_in_stock>10</quantity_in_stock>
+<param name="Вага">4кг</param>
+<param name="Зовнішні габарити">260х270х660</param>
+<param name="Комплектація">підставка, совок, кочерга, щітка</param></offer>
+<offer id="451" available="true" in_stock="true" selling_type="r">
+<name>Набір “California” для каміна та грилю: кочерга, совок, щітка</name>
+<vendorCode>30030019</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/nabor_dlja-mangala_grilja_california</url>
+<currencyId>UAH</currencyId>
+<categoryId>100061</categoryId>
+<price>1890</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/California/8.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/California/7.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;Набір для мангала, грилю чи каміну “California” – це практичний і зручний комплект для зберігання та впорядкування приладдя для мангала.. Його основна функція полягає в тому, щоб зберігати всі необхідні інструменти поруч, забезпечуючи легкий доступ до них під час прибирання гриля, мангала, барбекю, каміну чи пічки.&lt;/span&gt; &lt;/p&gt; &lt;p&gt; &lt;span id="docs-internal-guid-e126d135-7fff-463a-59b3-f6b7f9aaa414"&gt; &lt;/span&gt; &lt;/p&gt; &lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;Тримач виготовлений з міцного та вогнестійкого матеріалу, такого як кована сталь, що робить його довговічним та надійним. Він має компактну конструкцію зі спеціальними кріпленнями для підвішування кожного інструменту окремо.&lt;/span&gt; &lt;/p&gt;</description>
+<quantity_in_stock>10</quantity_in_stock>
+<param name="Вага">6кг</param>
+<param name="Зовнішні габарити">600х320х320</param>
+<param name="Комплектація">підставка, совок, кочерга, щітка</param></offer>
+<offer id="452" available="true" in_stock="true" selling_type="r">
+<name>Чохол Daddy Smoke для гриля-барбекю Brooklyn Small</name>
+<vendorCode>30030064</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/chehol-daddy-smoke-dlja-grilja-barbekju-brooklyn-small</url>
+<currencyId>UAH</currencyId>
+<categoryId>100072</categoryId>
+<price>1300</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/COVER%20BR%20SMALL/1.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/COVER%20BR%20SMALL/2.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/COVER%20BR%20SMALL/3.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/COVER%20BR%20SMALL/4.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;Пошитий зі щільної, водонепроникної тканини – 600 den. &lt;/span&gt; &lt;/p&gt; &lt;p&gt; &lt;span id="docs-internal-guid-dcab2b5d-7fff-5dbb-9466-a3caec023a74"&gt; &lt;/span&gt; &lt;/p&gt; &lt;p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"&gt; &lt;span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-variant-position: normal; vertical-align: baseline;"&gt;Чохол захистить ваш мангал від бруду, пилу, дощу та вологи. Ви без побоювань можете залишати мангал з підготовленими в ньому дровами або вугіллям під чохлом і при першій необхідності він буде готовий до використання. Потрібно буде лише зняти чохол. Як тканина так і нанесений логотип не схильні до вигорання на сонці, мають стійкість до впливу дощу.&lt;/span&gt; &lt;/p&gt;</description>
+<quantity_in_stock>10</quantity_in_stock>
+<param name="Розміри (ДхШхВ), мм">1040х365х980</param>
+<param name="Матеріал">водонепроникна тканина</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Щільність">600 den</param></offer>
+<offer id="454" available="true" in_stock="true" selling_type="r">
+<name>Гриль-вогнище OXA Glow (чаша для вогню)</name>
+<vendorCode>30010136</vendorCode>
+<url>https://daddysmoke.com.ua/chashi-dlja-vognju/gril-ochag-oxa-glow</url>
+<currencyId>UAH</currencyId>
+<categoryId>100069</categoryId>
+<price>28100</price>
+<picture>https://daddysmoke.com.ua/image/catalog/Gril-ochag%20OXA%20Glow/5.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Gril-ochag%20OXA%20Glow/4.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Gril-ochag%20OXA%20Glow/3.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Gril-ochag%20OXA%20Glow/1.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Gril-ochag%20OXA%20Glow/2.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Чаша для вогню Glow — ваш незамінний супутник для затишних вечорів на свіжому повітрі. Ця стильна та функціональна чаша стане центром уваги у вашому саду, патіо або зоні відпочинку, даруючи тепло і комфорт кожному вечора.&lt;/p&gt; &lt;h2&gt;Основні характеристики&lt;/h2&gt; &lt;ul&gt; &lt;li&gt;Високоякісні матеріали: Виготовлена зі сталі товщиною 3 мм, ця чаша забезпечує надзвичайну міцність і довговічність.&lt;/li&gt; &lt;li&gt;Термостійкість: Спеціальна фарба Termodur витримує високі температури, запобігаючи деформації та зберігаючи первинний вигляд чаші.&lt;/li&gt; &lt;li&gt;Елегантний дизайн: Сучасний і витончений вигляд робить чашу для вогню ідеальним доповненням будь-якого ландшафту, а також підійде під будь-який дизайн меблів.&lt;/li&gt; &lt;li&gt;Зручність у використанні: Легка в установці та транспортуванні, ця чаша дозволяє швидко та просто насолоджуватися теплом і атмосферою біля живого вогню.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;   &lt;/p&gt; &lt;p&gt;Чаша для вогню від ОХА створена для тих, хто цінує атмосферу живого вогню та комфортний відпочинок на природі. Це чудове рішення для будь-якого ландшафтного дизайну, яке зробить ваші вечори ще більш затишними та приємними.&lt;/p&gt;</description>
+<quantity_in_stock>10</quantity_in_stock>
+<param name="Висота">460 мм</param>
+<param name="Матеріал">сталь 3</param>
+<param name="Діаметр решітки">1200 мм</param>
+<param name="Товщина сталі">3 мм</param></offer>
+<offer id="455" available="true" in_stock="true" selling_type="r">
+<name>Гриль-вогнище OXA Blaze (чаша для вогню)</name>
+<vendorCode>30010134</vendorCode>
+<url>https://daddysmoke.com.ua/chashi-dlja-vognju/gril-ochag-oxa-blaze</url>
+<currencyId>UAH</currencyId>
+<categoryId>100069</categoryId>
+<price>16900</price>
+<picture>https://daddysmoke.com.ua/image/catalog/Gril-ochag%20OXA%20Blaze/4.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Gril-ochag%20OXA%20Blaze/1.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Gril-ochag%20OXA%20Blaze/2.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Gril-ochag%20OXA%20Blaze/3.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt; &lt;span style="font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px;"&gt;Чаша для вогню від ОХА Blaze — це поєднання інноваційного дизайну та високої функціональності для вашого комфортного відпочинку на свіжому повітрі. Завдяки своїй унікальній конструкції, ця чаша для вогню не лише створює атмосферу тепла і затишку, але й додає стильний акцент вашому саду чи патіо.&lt;/span&gt; &lt;/p&gt; &lt;h2 style="color: rgb(0, 0, 0); font-family: Verdana, Arial, Helvetica, sans-serif;"&gt;Основні характеристики&lt;/h2&gt; &lt;ul style="font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px;"&gt; &lt;li&gt;Виготовлена зі сталі товщиною 3 мм, наша чаша для вогню забезпечує надзвичайну міцність і тривалу службу.&lt;/li&gt; &lt;li&gt;Завдяки спеціальній конструкції, яка включає опорні елементи, чаша виглядає ніби левітує у повітрі, створюючи враження легкості та елегантності.&lt;/li&gt; &lt;li&gt;Вбудована труба ефективно відводить дим, забезпечуючи комфортне використання.&lt;/li&gt; &lt;li&gt;Чаша покрита спеціальною термостійкою фарбою, яка витримує екстремальні температури і зберігає свій вигляд навіть після тривалого використання.&lt;/li&gt; &lt;/ul&gt; &lt;p style="font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px;"&gt;З чашею для вогню Blaze ви зможете насолоджуватись приємними вечорами біля вогню без зайвих турбот. Додайте стиль і комфорт у свій зовнішній простір разом з ОХА!&lt;/p&gt;</description>
+<quantity_in_stock>10</quantity_in_stock>
+<param name="Висота">565 мм (без димоходу)</param>
+<param name="Матеріал">сталь 3</param>
+<param name="Вага">60 кг</param>
+<param name="Довжина">680 мм</param>
+<param name="Фарба">Thermodur</param>
+<param name="Ширина">750 мм</param>
+<param name="Висота з димоходом">2100 мм</param>
+<param name="Димохід">Труба сталь 3, діаметр 159 мм, висота 1.6 метра</param>
+<param name="Товщина сталі">3 мм</param></offer>
+<offer id="456" available="true" in_stock="true" selling_type="r">
+<name>Гриль-вогнище «OXA Corner» від Daddy Smoke з CorTen (чаша для вогню)</name>
+<vendorCode>30010132</vendorCode>
+<url>https://daddysmoke.com.ua/chashi-dlja-vognju/gril-ochag-oxa-corner-z-corten</url>
+<currencyId>UAH</currencyId>
+<categoryId>100069</categoryId>
+<price>19400</price>
+<picture>https://daddysmoke.com.ua/image/catalog/Gril-ochag%20OXA%20Corner%20z%20CorTen/fire_corner_15.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Gril-ochag%20OXA%20Corner%20z%20CorTen/fire_corner_17.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Gril-ochag%20OXA%20Corner%20z%20CorTen/fire_corner_16.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Gril-ochag%20OXA%20Corner%20z%20CorTen/fire_corner_18.JPG</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Gril-ochag%20OXA%20Corner%20z%20CorTen/fire_corner_20.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Gril-ochag%20OXA%20Corner%20z%20CorTen/fire_corner_19.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Gril-ochag%20OXA%20Corner%20z%20CorTen/fire_corner_21.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Гриль-вогнище OXA Corner — компактне та функціональне вогнище у лінійці чаш для вогню ОХА. Розміри (73х73 см) дозволяють збирати компанію для затишного вечора навіть на невеликому подвір’ї.&lt;/p&gt; &lt;p&gt;У комплекті решітка з ручками із нержавіючої сталі, що дозволяє використовувати вогнище як барбекю. Розмір решітки — 42х42 см. Решітка встановлюється за допомогою 4-х кріплень, які легко кріпляться за необхідності та знімаються.&lt;/p&gt; &lt;p&gt;Чаша для вогню виготовлена із кортенівської сталі (CorTen). І має ряд своїх переваг.&lt;/p&gt; &lt;h2&gt;Основні характеристики&lt;/h2&gt; &lt;p&gt;• не іржавіє, не гниє та не лущиться;&lt;/p&gt; &lt;p&gt;• здатна витримувати високі температури;&lt;/p&gt; &lt;p&gt;• стійка до корозії – патина (природний шар іржі) на поверхні не дає руйнуватися металу під дією зовнішніх чинників;&lt;/p&gt; &lt;p&gt;• термін експлуатації — гарантовано кілька десятків років;&lt;/p&gt; &lt;p&gt;• естетична – з кожним роком сталь стає більш насиченого рудого кольору.&lt;/p&gt; &lt;p&gt;         &lt;/p&gt; &lt;p&gt;Кострова чаша ОХА — чудове рішення для тих, хто любить філософію вечорів біля багаття, але при цьому бажає зберегти естетку свого будинку.&lt;/p&gt;</description>
+<quantity_in_stock>10</quantity_in_stock>
+<param name="Матеріал">CorTen (кортенівська сталь)</param>
+<param name="Вага">53 кг</param>
+<param name="Матеріал основної решітки">Нержавіюча харчова сталь</param>
+<param name="Габаритні розміри (ДхШхВ">730х730х400 мм</param>
+<param name="Розмір решітки">423х423 мм</param></offer>
+<offer id="458" available="true" in_stock="true" selling_type="r">
+<name>Кострова чаша-вогнище OXA Taper з CorTen (чаша для вогню)</name>
+<vendorCode>30010133</vendorCode>
+<url>https://daddysmoke.com.ua/chashi-dlja-vognju/kostrovaja-chasha-ochag-oxa-taper-z-corten</url>
+<currencyId>UAH</currencyId>
+<categoryId>100069</categoryId>
+<price>29500</price>
+<picture>https://daddysmoke.com.ua/image/catalog/chasha-ochag%20OXA%20Taper%20z%20CorTen/fire_taper_15.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/chasha-ochag%20OXA%20Taper%20z%20CorTen/fire_taper_17.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/chasha-ochag%20OXA%20Taper%20z%20CorTen/fire_taper_16.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/chasha-ochag%20OXA%20Taper%20z%20CorTen/fire_taper_22.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/chasha-ochag%20OXA%20Taper%20z%20CorTen/fire_taper_19.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/chasha-ochag%20OXA%20Taper%20z%20CorTen/fire_taper_21.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/chasha-ochag%20OXA%20Taper%20z%20CorTen/fire_taper_18.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/chasha-ochag%20OXA%20Taper%20z%20CorTen/fire_taper_20.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p style="font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px;"&gt;Кострова чаша-вогнище OXA Taper — простий та лаконічний дизайн, що пасуватиме кожному подвір’ю. Має додаткове днище, що значно полегшує процес очищення та подовжує термін експлуатації.&lt;/p&gt; &lt;p style="font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px;"&gt;Висота вогнища — 140 см, а ширина та довжина — 60 см. Негроміздкі розміри чаші дозволять збирати компанію для затишного вечора навіть на невеликому подвір’ї.&lt;/p&gt; &lt;p style="font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px;"&gt;Чаша для вогню виготовлена із кортенівської сталі (CorTen). І має ряд своїх переваг.&lt;/p&gt; &lt;h2 style="color: rgb(0, 0, 0); font-family: Verdana, Arial, Helvetica, sans-serif;"&gt;Основні переваги&lt;/h2&gt; &lt;ul style="font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px;"&gt; &lt;li&gt;не іржавіє, не гниє та не лущиться;&lt;/li&gt; &lt;li&gt;здатна витримувати високі температури;&lt;/li&gt; &lt;li&gt;стійка до корозії – патина (природний шар іржі) на поверхні не дає руйнуватися металу під дією зовнішніх чинників;&lt;/li&gt; &lt;li&gt;термін експлуатації — гарантовано кілька десятків років;&lt;/li&gt; &lt;li&gt;естетична – з кожним роком сталь стає більш насиченого рудого кольору.&lt;/li&gt; &lt;/ul&gt; &lt;p style="font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px;"&gt;Кострова чаша ОХА — чудове рішення для тих, хто любить філософію вечорів біля багаття, але при цьому бажає зберегти естетку свого будинку.&lt;/p&gt;</description>
+<quantity_in_stock>10</quantity_in_stock>
+<param name="Матеріал">CorTen (кортенівська сталь)</param>
+<param name="Вага">66,5 кг</param>
+<param name="Габаритні розміри (ДхШхВ">600х600х1400 мм</param></offer>
+<offer id="460" available="true" in_stock="true" selling_type="r">
+<name>Мангал Daddy Smoke із 5 мм на 12 шампурів</name>
+<vendorCode>30010196</vendorCode>
+<url>https://daddysmoke.com.ua/grili-so-stali-5-mm/mangal-daddy-smoke-s-5-mm-na-12-shampurov</url>
+<currencyId>UAH</currencyId>
+<categoryId>100059</categoryId>
+<price>6500</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_12/1_mangal.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_12/11.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_12/3%20%281%29.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_12/2%20%281%29.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_12/8.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_12/6.png</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Мангал від Daddy Smoke на 12 шампурів — відмінне рішення для тих, хто хоче якісний та функціональний гриль на довгі роки. Мангали від Daddy Smoke — це серійне виробництво з продуманими конструкторськими рішеннями.&lt;/p&gt; &lt;p&gt;Мангал виготовлений зі стійкої до корозії та температур сталі 5 мм, має якісні зварювальні шви. Чаша мангалу має цільно-гнуту конструкцію. Покритий термо- та зносостійкою фарбою «Thermodur 600-ASS BBQ».&lt;/p&gt; &lt;p&gt;Нашими мангалами користуються заклади громадського харчування впродовж 3-5 років. І на яких кожного дня смажать понад 10 кілограмів продуктів. Тому гарантовано покупка гриля Daddy Smoke – не на один сезон. Для зручності використання є додаткові місця для зберігання: дві бокові полиці та одна внизу для вугілля або всього, що треба мати під рукою.&lt;/p&gt; &lt;p&gt;Мангал приїжджає до вас в розібраному вигляді. У комплекті є все необхідне для його складання: деталі, інструменти, інструкція. Обирайте найкраще, купуйте мангал від Daddy Smoke!&lt;/p&gt;</description>
+<quantity_in_stock>50</quantity_in_stock>
+<param name="Місткість">12 шампурів</param>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">1180х415х860 мм</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">39 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Розмір робочої поверхні гриля, мм">655х340</param>
+<param name="Тип мангалу">стаціонарний</param>
+<param name="Товщина сталі">5 мм</param>
+<param name="Комплектація">мангал, полиця для інвентарю, 2 бічні полиці.</param></offer>
+<offer id="468" available="true" in_stock="true" selling_type="r">
+<name>Мангал Daddy Smoke із 5 мм на 16 шампурів</name>
+<vendorCode>30010197</vendorCode>
+<url>https://daddysmoke.com.ua/grili-so-stali-5-mm/mangal-daddy-smoke-s-5-mm-na-16-shampurov</url>
+<currencyId>UAH</currencyId>
+<categoryId>100059</categoryId>
+<price>8700</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_16/4%20%281%29.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_16/1%20%281%29.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_16/5%20%281%29.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_16/3%20%281%29.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_16/6.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_16/18.png</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Мангал від Daddy Smoke на 16 шампурів — відмінне рішення для тих, хто хоче якісний та функціональний гриль на довгі роки. Мангали від Daddy Smoke — це серійне виробництво з продуманими конструкторськими рішеннями.&lt;/p&gt; &lt;p&gt;Мангал виготовлений зі стійкої до корозії та температур сталі 5 мм, має якісні зварювальні шви. Чаша мангалу має цільно-гнуту конструкцію. Покритий термо- та зносостійкою фарбою «Thermodur 600-ASS BBQ».&lt;/p&gt; &lt;p&gt;Нашими мангалами користуються заклади громадського харчування впродовж 3-5 років. І на яких кожного дня смажать понад 10 кілограмів продуктів. Тому гарантовано покупка гриля Daddy Smoke – не на один сезон. Для зручності використання є додаткові місця для зберігання: дві бокові полиці та одна внизу для вугілля або всього, що треба мати під рукою.&lt;/p&gt; &lt;p&gt;Мангал приїжджає до вас в розібраному вигляді. У комплекті є все необхідне для його складання: деталі, інструменти, інструкція. Обирайте найкраще, купуйте мангал від Daddy Smoke!&lt;/p&gt;</description>
+<quantity_in_stock>50</quantity_in_stock>
+<param name="Місткість">16 шампурів</param>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">1445х415х860 мм</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">48 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Розмір робочої поверхні гриля, мм">920х340</param>
+<param name="Тип мангалу">стаціонарний</param>
+<param name="Товщина сталі">5 мм</param>
+<param name="Комплектація">мангал, полиця для інвентарю, 2 бічні полиці.</param></offer>
+<offer id="469" available="true" in_stock="true" selling_type="r">
+<name>Мангал барбекю Daddy Smoke із 5 мм на 12 шампурів</name>
+<vendorCode>30010198</vendorCode>
+<url>https://daddysmoke.com.ua/grili-so-stali-5-mm/mangal-barbekju-daddy-smoke-s-5-mm-na-12-shampurov</url>
+<currencyId>UAH</currencyId>
+<categoryId>100059</categoryId>
+<price>9300</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_bbq12/123.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_bbq12/2%20%281%29.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_bbq12/1%20%281%29.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_bbq12/4%20%281%29.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_12/8.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_bbq12/10.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_12/6.png</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Мангал барбекю від Daddy Smoke на 12 шампурів — відмінне рішення для тих, хто хоче якісний та функціональний гриль на довгі роки. Мангали від Daddy Smoke — це серійне виробництво з продуманими конструкторськими рішеннями.&lt;/p&gt; &lt;p&gt;Мангал виготовлений зі стійкої до корозії та температур сталі 5 мм, має якісні зварювальні шви. Чаша мангалу має цільно-гнуту конструкцію. Кришка обладнана шибером для контролю температури. Покритий термо та зносо стійкою фарбою «Thermodur 600-ASS BBQ».&lt;/p&gt; &lt;p&gt;Нашими мангалами користуються заклади громадського харчування впродовж 3-5 років. І на яких кожного дня смажать понад 10 кілограмів продуктів. Тому гарантовано покупка гриля Daddy Smoke – не на один сезон. Для зручності використання є додаткові місця для зберігання: дві бокові полиці та одна внизу для вугілля або всього, що треба мати під рукою.&lt;/p&gt; &lt;p&gt;Мангал приїжджає до вас в розібраному вигляді. У комплекті є все необхідне для його складання: деталі, інструменти, інструкція. Обирайте найкраще, купуйте мангал від Daddy Smoke!&lt;/p&gt;</description>
+<quantity_in_stock>50</quantity_in_stock>
+<param name="Місткість">12 шампурів</param>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">1180х415х950 мм</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">40 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Розмір робочої поверхні гриля, мм">655х340</param>
+<param name="Тип мангалу">стаціонарний</param>
+<param name="Товщина сталі">5 мм</param>
+<param name="Комплектація">мангал, полиця для інвентарю, 2 бічні полиці, решітка гриль</param></offer>
+<offer id="470" available="true" in_stock="true" selling_type="r">
+<name>Мангал барбекю Daddy Smoke із 5 мм на 16 шампурів</name>
+<vendorCode>30010199</vendorCode>
+<url>https://daddysmoke.com.ua/grili-so-stali-5-mm/mangal-barbekju-daddy-smoke-s-5-mm-na-16-shampurov</url>
+<currencyId>UAH</currencyId>
+<categoryId>100059</categoryId>
+<price>11300</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_bbq16/1234.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_bbq16/3%20%281%29.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_bbq16/2%20%281%29.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_bbq12/4%20%281%29.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_12/8.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_bbq12/10.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_12/6.png</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Мангал барбекю від Daddy Smoke на 16 шампурів — відмінне рішення для тих, хто хоче якісний та функціональний гриль на довгі роки. Мангали від Daddy Smoke — це серійне виробництво з продуманими конструкторськими рішеннями.&lt;/p&gt; &lt;p&gt;Мангал виготовлений зі стійкої до корозії та температур сталі 5 мм, має якісні зварювальні шви. Чаша мангалу має цільно-гнуту конструкцію. Кришка обладнана шибером для контролю температури. Покритий термо та зносо стійкою фарбою «Thermodur 600-ASS BBQ».&lt;/p&gt; &lt;p&gt;Нашими мангалами користуються заклади громадського харчування впродовж 3-5 років. І на яких кожного дня смажать понад 10 кілограмів продуктів. Тому гарантовано покупка гриля Daddy Smoke – не на один сезон. Для зручності використання є додаткові місця для зберігання: дві бокові полиці та одна внизу для вугілля або всього, що треба мати під рукою.&lt;/p&gt; &lt;p&gt;Мангал приїжджає до вас в розібраному вигляді. У комплекті є все необхідне для його складання: деталі, інструменти, інструкція. Обирайте найкраще, купуйте мангал від Daddy Smoke!&lt;/p&gt;</description>
+<quantity_in_stock>50</quantity_in_stock>
+<param name="Місткість">16 шампурів</param>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">1445х415х950 мм</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">50 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Розмір робочої поверхні гриля, мм">920х340</param>
+<param name="Тип мангалу">стаціонарний</param>
+<param name="Товщина сталі">5 мм</param>
+<param name="Комплектація">мангал, полиця для інвентарю, 2 бічні полиці, решітка гриль</param></offer>
+<offer id="471" available="true" in_stock="true" selling_type="r">
+<name>Мангал з пічкою Daddy Smoke із 5 мм</name>
+<vendorCode>30010200</vendorCode>
+<url>https://daddysmoke.com.ua/grili-so-stali-5-mm/mangal-s-pechkoj-daddy-smoke-s-5-mm</url>
+<currencyId>UAH</currencyId>
+<categoryId>100064</categoryId>
+<price>14700</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_pich/1.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_pich/2.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_pich/3.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_pich/4.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_pich/17.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_pich/11.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_pich/5.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_pich/6.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_pich/15.png</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Піч - барбекю від Daddy Smoke на 12 шампурів — унікальне рішення, яке поєднує в собі піч під казан, мангал та барбекю.&lt;/p&gt; &lt;p&gt;Мангали від Daddy Smoke — це серійне виробництво з продуманими конструкторськими рішеннями.&lt;/p&gt; &lt;p&gt;Піч барбекю виготовлена зі стійкої до корозії та температур сталі 5 мм, має якісні зварювальні шви. Чаша мангалу та піч мають цільно-гнуту конструкцію. Кришка мангалу обладнана шибером для контролю температури. Піч обладнана системою AIR-control, має з’ємний зольник та два кільця під казан різного діаметру. Покритий термо та зносо стійкою фарбою «Thermodur 600-ASS BBQ».&lt;/p&gt; &lt;p&gt;Нашими мангалами користуються заклади громадського харчування впродовж 3-5 років. І на яких кожного дня смажать понад 10 кілограмів продуктів. Тому гарантовано покупка гриля Daddy Smoke – не на один сезон. &lt;/p&gt; &lt;p&gt;Піч розрахована під казан, вог чи посуд із пластким дном. Внутрішній діаметр кілець 290 та 340 мм. За рахунок системи AIR-control можна з легкістю контролювати температуру в печі та готувати найвишуканіші страви. Для зручності використання є додаткові місця для зберігання: дві бокові полиці та одна внизу для вугілля або всього, що треба мати під рукою.&lt;/p&gt; &lt;p&gt;Піч - барбекю приїжджає до вас в розібраному вигляді. У комплекті є все необхідне для його складання: деталі, інструменти, інструкція. &lt;/p&gt; &lt;p&gt;Обирайте найкраще, купуйте мангал від Daddy Smoke!&lt;/p&gt;</description>
+<quantity_in_stock>50</quantity_in_stock>
+<param name="Місткість">12 шампурів</param>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">1350х560х860 мм</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">73 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Об'єм">45 л</param>
+<param name="Розмір робочої поверхні гриля, мм">655х355</param>
+<param name="Тип мангалу">стаціонарний</param>
+<param name="Товщина сталі">5 мм</param>
+<param name="Комплектація">мангал, полиця для інвентарю, 2 бічні полиці, піч, димохід</param></offer>
+<offer id="472" available="true" in_stock="true" selling_type="r">
+<name>Барбекю з пічкою Daddy Smoke із 5 мм</name>
+<vendorCode>30010201</vendorCode>
+<url>https://daddysmoke.com.ua/grili-so-stali-5-mm/barbekju-s-pechkoj-daddy-smoke-s-5-mm</url>
+<currencyId>UAH</currencyId>
+<categoryId>100064</categoryId>
+<price>17500</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_pich%2Bbbq/1%20%281%29.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_pich%2Bbbq/4%20%281%29.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_pich%2Bbbq/5%20%281%29.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_pich%2Bbbq/7.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_pich/17.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_pich/11.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_pich%2Bbbq/10.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_pich/15.png</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Піч - барбекю від Daddy Smoke на 12 шампурів — унікальне рішення, яке поєднує в собі піч під казан, мангал та барбекю.&lt;/p&gt; &lt;p&gt;Мангали від Daddy Smoke — це серійне виробництво з продуманими конструкторськими рішеннями.&lt;/p&gt; &lt;p&gt;Піч барбекю виготовлена зі стійкої до корозії та температур сталі 5 мм, має якісні зварювальні шви. Чаша мангалу та піч мають цільно-гнуту конструкцію. Кришка мангалу обладнана шибером для контролю температури. Піч обладнана системою AIR-control, має з’ємний зольник та два кільця під казан різного діаметру. Покритий термо та зносо стійкою фарбою «Thermodur 600-ASS BBQ».&lt;/p&gt; &lt;p&gt;Нашими мангалами користуються заклади громадського харчування впродовж 3-5 років. І на яких кожного дня смажать понад 10 кілограмів продуктів. Тому гарантовано покупка гриля Daddy Smoke – не на один сезон. &lt;/p&gt; &lt;p&gt;Піч розрахована під казан, вог чи посуд із пластким дном. Внутрішній діаметр кілець 290 та 340 мм. За рахунок системи AIR-control можна з легкістю контролювати температуру в печі та готувати найвишуканіші страви. Для зручності використання є додаткові місця для зберігання: дві бокові полиці та одна внизу для вугілля або всього, що треба мати під рукою.&lt;/p&gt; &lt;p&gt;Піч - барбекю приїжджає до вас в розібраному вигляді. У комплекті є все необхідне для його складання: деталі, інструменти, інструкція. &lt;/p&gt; &lt;p&gt;Обирайте найкраще, купуйте мангал від Daddy Smoke!&lt;/p&gt;</description>
+<quantity_in_stock>50</quantity_in_stock>
+<param name="Місткість">12 шампурів</param>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">1350х560х950 мм</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">83 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Об'єм">45 л</param>
+<param name="Розмір робочої поверхні гриля, мм">655х355</param>
+<param name="Тип мангалу">стаціонарний</param>
+<param name="Товщина сталі">5 мм</param>
+<param name="Комплектація">мангал, полиця для інвентарю, 2 бічні полиці, решітка гриль, піч, димохід</param></offer>
+<offer id="473" available="true" in_stock="true" selling_type="r">
+<name>Кругла піч під казан та сковорідку Daddy Smoke</name>
+<vendorCode>30010202</vendorCode>
+<url>https://daddysmoke.com.ua/pechi-pod-kazan/kruglaja-pech-pod-kazan-daddy-smoke</url>
+<currencyId>UAH</currencyId>
+<categoryId>100064</categoryId>
+<price>5200</price>
+<picture>https://daddysmoke.com.ua/image/catalog/product/pich_kazan/1%20%281%29.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/pich_kazan/10.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/pich_kazan/3%20%281%29.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/pich_kazan/9.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/pich_kazan/7.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/pich_kazan/15.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/pich_kazan/14.png</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Насолоджуйтесь приготуванням улюблених страв на свіжому повітрі з круглою піччю під казан та сковороду WOK. Ця піч ідеально підходить для приготування плову, шурпи, бограча, смаженої картопельки та інших страв у казані об'ємом, діаметром до 390 мм. Піч від Daddy Smoke комплектована перехідником для казанів меншого діаметру, до 390 мм.  від 10 до 45 літрів.&lt;/p&gt; &lt;p&gt; &lt;b&gt;Основні характеристики:&lt;/b&gt; &lt;br&gt; &lt;/p&gt; &lt;p&gt;Діаметр печі: 390 мм – оптимальний розмір для більшості стандартних казанів. Діаметр перехідника (у комплекті з піччю) - 290 мм. &lt;/p&gt; &lt;p&gt;Товщина стінок: 3 мм – забезпечує довговічність і рівномірний розподіл тепла.&lt;/p&gt; &lt;p&gt;Матеріал: високоякісна сталь з жаростійким покриттям для захисту від корозії.&lt;/p&gt; &lt;p&gt;Тип палива: дрова або деревне вугілля – екологічно чисте та доступне паливо.&lt;/p&gt; &lt;p&gt;Конструкція: розбірна з знімними ніжками для зручного транспортування та зберігання.&lt;/p&gt; &lt;p&gt;Додаткові елементи: отвори на бокових стінках працюють як піддувало, дверцята топки.&lt;/p&gt; &lt;p&gt; &lt;b&gt;Переваги нашої печі:&lt;br&gt; &lt;/b&gt; &lt;/p&gt; &lt;p&gt;Універсальність: підходить для різних об'ємів казанів, що дозволяє готувати як для невеликої компанії, так і для великого застілля.&lt;/p&gt; &lt;p&gt;Економія палива: завдяки ефективній конструкції піч забезпечує мінімальну витрату дров без втрати тепловіддачі.&lt;/p&gt; &lt;p&gt;Зручність у використанні: розбірна конструкція та знімні ніжки спрощують транспортування та зберігання.&lt;/p&gt; &lt;p&gt;Безпека: жаростійке покриття та міцна конструкція забезпечують безпечне використання на відкритому повітрі.&lt;/p&gt; &lt;p&gt;Ця піч стане незамінним помічником для приготування смачних страв на природі чи на дачі. Її надійність, зручність та ефективність оцінять як початківці, так і досвідчені кулінари.&lt;/p&gt;</description>
+<quantity_in_stock>50</quantity_in_stock>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">420х552х836 мм</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">20 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Тип">Піч</param>
+<param name="Діаметр">390 мм</param>
+<param name="Товщина сталі">3 мм</param>
+<param name="Комплектація">піч, перехідник для меншого діаметра казана</param></offer>
+<offer id="505" available="true" in_stock="true" selling_type="r">
+<name>Стіл  Daddy Smoke Pro на колесах</name>
+<vendorCode>30030007</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/daddy-smoke-pro</url>
+<currencyId>UAH</currencyId>
+<categoryId>100061</categoryId>
+<price>5650</price>
+<picture>https://daddysmoke.com.ua/image/catalog/%20%D0%BD%D0%BE%D0%B2%D0%B8%D0%B9_1/1.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/%20%D0%BD%D0%BE%D0%B2%D0%B8%D0%B9_1/2.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/%20%D0%BD%D0%BE%D0%B2%D0%B8%D0%B9_1/3.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/%20%D0%BD%D0%BE%D0%B2%D0%B8%D0%B9_1/4.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/%20%D0%BD%D0%BE%D0%B2%D0%B8%D0%B9_1/5.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p data-start="844" data-end="1209"&gt;Стіл &lt;strong data-start="887" data-end="902"&gt;DADDY SMOKE PRO&lt;/strong&gt; — більше, ніж просто зручність. Це мобільний помічник для ваших барбекю-вечірок. Легко пересувається завдяки колесам, витримує навантаження завдяки міцній металевій конструкції та виглядає стильно завдяки захисному антикорозійному покриттю. Зручна полиця дозволить завжди тримати все необхідне під рукою.&lt;/p&gt;</description>
+<quantity_in_stock>7</quantity_in_stock>
+<param name="Покриття">антикорозійна фарба</param>
+<param name="Розміри (ДхШхВ), мм">900х500х800 мм</param>
+<param name="Матеріал">сталь</param>
+<param name="Вага">26 кг</param>
+<param name="Товщина сталі">2 мм</param>
+<param name="Комплектація">стіл, полиця для інвентарю, 2 колеса</param></offer>
+<offer id="506" available="true" in_stock="true" selling_type="r">
+<name>Чохол Daddy Smoke для мангалу-барбекю зі сталі 5 мм на 16 шампурів</name>
+<vendorCode>33030004</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/chehol-daddy-smoke-dlja-mangala-iz-stali-5-mm-na-16-shampurov</url>
+<currencyId>UAH</currencyId>
+<categoryId>100059</categoryId>
+<price>1560</price>
+<picture>https://daddysmoke.com.ua/image/catalog/_5%D0%BC%D0%BC/12.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/_5%D0%BC%D0%BC/11.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/_5%D0%BC%D0%BC/13.png</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Пошитий із щільної, водонепроникної тканини &lt;strong data-start="182" data-end="193"&gt;600 den&lt;/strong&gt;, що забезпечує надійний захист мангалу від &lt;strong data-start="237" data-end="260"&gt;дощу, пилу та бруду&lt;/strong&gt;.&lt;br data-start="261" data-end="264"&gt; Чохол допомагає зберегти мангал у чистоті та захищає його від зовнішніх впливів під час зберігання.&lt;br data-start="363" data-end="366"&gt; &lt;strong data-start="366" data-end="408" data-is-only-node=""&gt;Тканина та логотип стійкі до вигорання&lt;/strong&gt;, не бояться сонця й опадів.&lt;br data-start="436" data-end="439"&gt; Практичний, довговічний і зручний у використанні — ідеальне рішення для догляду за вашим мангалом Daddy Smoke.&lt;/p&gt;</description>
+<quantity_in_stock>99</quantity_in_stock>
+<param name="Розміри (ДхШхВ), мм">1455х425х950</param>
+<param name="Матеріал">водонепроникна тканина</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Моделі мангалів">Мангал барбекю Daddy Smoke із 5 мм на 16 шампурів</param>
+<param name="Щільність">600 den</param></offer>
+<offer id="507" available="true" in_stock="true" selling_type="r">
+<name>Чохол Daddy Smoke для мангалу зі сталі 5 мм на 12 шампурів</name>
+<vendorCode>33030003</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/chehol-daddy-smoke-dlja-mangala-iz-stali-5-mm-na-12-shampurov</url>
+<currencyId>UAH</currencyId>
+<categoryId>100059</categoryId>
+<price>1420</price>
+<picture>https://daddysmoke.com.ua/image/catalog/_5%D0%BC%D0%BC/15.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/_5%D0%BC%D0%BC/11.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/_5%D0%BC%D0%BC/13.png</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Пошитий із щільної, водонепроникної тканини &lt;strong data-start="182" data-end="193"&gt;600 den&lt;/strong&gt;, що забезпечує надійний захист мангалу від &lt;strong data-start="237" data-end="260"&gt;дощу, пилу та бруду&lt;/strong&gt;.&lt;br data-start="261" data-end="264"&gt; Чохол допомагає зберегти мангал у чистоті та захищає його від зовнішніх впливів під час зберігання.&lt;br data-start="363" data-end="366"&gt; &lt;strong data-start="366" data-end="408" data-is-only-node=""&gt;Тканина та логотип стійкі до вигорання&lt;/strong&gt;, не бояться сонця й опадів.&lt;br data-start="436" data-end="439"&gt; Практичний, довговічний і зручний у використанні — ідеальне рішення для догляду за вашим мангалом Daddy Smoke.&lt;/p&gt;</description>
+<quantity_in_stock>95</quantity_in_stock>
+<param name="Розміри (ДхШхВ), мм">1190х425х860</param>
+<param name="Матеріал">водонепроникна тканина</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Моделі мангалів">Мангал Daddy Smoke із 5 мм на 12 шампурів</param>
+<param name="Щільність">600 den</param>
+<param name="Форм фактор">повнорозмірний чохол накидного типу</param></offer>
+<offer id="508" available="true" in_stock="true" selling_type="r">
+<name>Чохол Daddy Smoke для мангалу зі сталі 5 мм на 16 шампурів</name>
+<vendorCode>33030006</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/-chohol-daddy-smoke-dlja-mangalu-zi-stali--5-mm-na-16-shampuriv</url>
+<currencyId>UAH</currencyId>
+<categoryId>100059</categoryId>
+<price>1560</price>
+<picture>https://daddysmoke.com.ua/image/catalog/_5%D0%BC%D0%BC/15.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/_5%D0%BC%D0%BC/13.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/_5%D0%BC%D0%BC/12.png</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Пошитий із щільної, водонепроникної тканини &lt;strong data-start="182" data-end="193"&gt;600 den&lt;/strong&gt;, що забезпечує надійний захист мангалу від &lt;strong data-start="237" data-end="260"&gt;дощу, пилу та бруду&lt;/strong&gt;.&lt;br data-start="261" data-end="264"&gt; Чохол допомагає зберегти мангал у чистоті та захищає його від зовнішніх впливів під час зберігання.&lt;br data-start="363" data-end="366"&gt; &lt;strong data-start="366" data-end="408" data-is-only-node=""&gt;Тканина та логотип стійкі до вигорання&lt;/strong&gt;, не бояться сонця й опадів.&lt;br data-start="436" data-end="439"&gt; Практичний, довговічний і зручний у використанні — ідеальне рішення для догляду за вашим мангалом Daddy Smoke.&lt;/p&gt;</description>
+<quantity_in_stock>98</quantity_in_stock>
+<param name="Розміри (ДхШхВ), мм">1455х425х860</param>
+<param name="Матеріал">водонепроникна тканина</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Моделі мангалів">Мангал Daddy Smoke із 5 мм на 16 шампурів</param>
+<param name="Щільність">600 den</param>
+<param name="Форм фактор">повнорозмірний чохол накидного типу</param></offer>
+<offer id="509" available="true" in_stock="true" selling_type="r">
+<name>Чохол Daddy Smoke для мангалу-барбекю зі сталі 5 мм на 12 шампурів</name>
+<vendorCode>33030005</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/chohol-daddy-smoke-dlja-mangalu-barbekju-zi-stali-5-mm-na-12-shampuriv</url>
+<currencyId>UAH</currencyId>
+<categoryId>100059</categoryId>
+<price>1420</price>
+<picture>https://daddysmoke.com.ua/image/catalog/_5%D0%BC%D0%BC/12.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/_5%D0%BC%D0%BC/11.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/_5%D0%BC%D0%BC/13.png</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Пошитий із щільної, водонепроникної тканини &lt;strong data-start="182" data-end="193"&gt;600 den&lt;/strong&gt;, що забезпечує надійний захист мангалу від &lt;strong data-start="237" data-end="260"&gt;дощу, пилу та бруду&lt;/strong&gt;.&lt;br data-start="261" data-end="264"&gt;Чохол допомагає зберегти мангал у чистоті та захищає його від зовнішніх впливів під час зберігання.&lt;br data-start="363" data-end="366"&gt; &lt;strong data-start="366" data-end="408" data-is-only-node=""&gt;Тканина та логотип стійкі до вигорання&lt;/strong&gt;, не бояться сонця й опадів.&lt;br data-start="436" data-end="439"&gt;Практичний, довговічний і зручний у використанні — ідеальне рішення для догляду за вашим мангалом Daddy Smoke.&lt;/p&gt;</description>
+<quantity_in_stock>94</quantity_in_stock>
+<param name="Розміри (ДхШхВ), мм">1190х425х950</param>
+<param name="Матеріал">водонепроникна тканина</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Моделі мангалів">Мангал барбекю Daddy Smoke із 5 мм на 12 шампурів</param>
+<param name="Щільність">600 den</param>
+<param name="Форм фактор">повнорозмірний чохол накидного типу</param></offer>
+<offer id="510" available="true" in_stock="true" selling_type="r">
+<name>Чохол Daddy Smoke для барбекю з пічкою Daddy Smoke зі сталі 5 мм</name>
+<vendorCode>33030001</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/chohol-daddy-smoke-dlja-barbekju-z-pichkoju-daddy-smoke-zi-stali-5-mm</url>
+<currencyId>UAH</currencyId>
+<categoryId>100064</categoryId>
+<price>1980</price>
+<picture>https://daddysmoke.com.ua/image/catalog/_5%D0%BC%D0%BC/14.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/_5%D0%BC%D0%BC/16.png</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Пошитий із щільної, водонепроникної тканини &lt;strong data-start="182" data-end="193"&gt;600 den&lt;/strong&gt;, що забезпечує надійний захист мангалу від &lt;strong data-start="237" data-end="260"&gt;дощу, пилу та бруду&lt;/strong&gt;.&lt;br data-start="261" data-end="264"&gt; Чохол допомагає зберегти мангал у чистоті та захищає його від зовнішніх впливів під час зберігання.&lt;br data-start="363" data-end="366"&gt; &lt;strong data-start="366" data-end="408" data-is-only-node=""&gt;Тканина та логотип стійкі до вигорання&lt;/strong&gt;, не бояться сонця й опадів.&lt;br data-start="436" data-end="439"&gt; Практичний, довговічний і зручний у використанні — ідеальне рішення для догляду за вашим мангалом Daddy Smoke.&lt;/p&gt;</description>
+<quantity_in_stock>95</quantity_in_stock>
+<param name="Розміри (ДхШхВ), мм">1360х570х950</param>
+<param name="Матеріал">водонепроникна тканина</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Моделі мангалів">Барбекю з пічкою Daddy Smoke із 5 мм</param>
+<param name="Щільність">600 den</param>
+<param name="Форм фактор">повнорозмірний чохол накидного типу</param></offer>
+<offer id="511" available="true" in_stock="true" selling_type="r">
+<name>Чохол Daddy Smoke для мангалу з пічкою Daddy Smoke зі сталі 5 мм</name>
+<vendorCode>33030002</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/chehol-daddy-smoke-dlja-mangala-s-pechju-daddy-smoke-iz-stali-5-mm</url>
+<currencyId>UAH</currencyId>
+<categoryId>100064</categoryId>
+<price>1980</price>
+<picture>https://daddysmoke.com.ua/image/catalog/_5%D0%BC%D0%BC/14.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/_5%D0%BC%D0%BC/16.png</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p&gt;Пошитий із щільної, водонепроникної тканини &lt;strong data-start="182" data-end="193"&gt;600 den&lt;/strong&gt;, що забезпечує надійний захист мангалу від &lt;strong data-start="237" data-end="260"&gt;дощу, пилу та бруду&lt;/strong&gt;.&lt;br data-start="261" data-end="264"&gt; Чохол допомагає зберегти мангал у чистоті та захищає його від зовнішніх впливів під час зберігання.&lt;br data-start="363" data-end="366"&gt; &lt;strong data-start="366" data-end="408" data-is-only-node=""&gt;Тканина та логотип стійкі до вигорання&lt;/strong&gt;, не бояться сонця й опадів.&lt;br data-start="436" data-end="439"&gt; Практичний, довговічний і зручний у використанні — ідеальне рішення для догляду за вашим мангалом Daddy Smoke.&lt;/p&gt;</description>
+<quantity_in_stock>96</quantity_in_stock>
+<param name="Розміри (ДхШхВ), мм">1360х570х950</param>
+<param name="Матеріал">водонепроникна тканина</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Моделі мангалів">Мангал з пічкою Daddy Smoke із 5 мм</param>
+<param name="Щільність">600 den</param>
+<param name="Форм фактор">повнорозмірний чохол накидного типу</param></offer>
+<offer id="517" available="true" in_stock="true" selling_type="r">
+<name>Мангал барбекю Daddy Smoke на 12 шампурів з колесами та термометром</name>
+<vendorCode>300101981</vendorCode>
+<url>https://daddysmoke.com.ua/grili-so-stali-5-mm/mangal-barbekju-daddy-smoke-na-12-shampurov-s-kolesami-i-termometrom</url>
+<currencyId>UAH</currencyId>
+<categoryId>100059</categoryId>
+<price>9800</price>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/12shamp/1.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/12shamp/6.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/12shamp/4.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/12shamp/3.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/12shamp/5.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/12shamp/13.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/12shamp/14.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/12shamp/18.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/12shamp/17.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/12shamp/11.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p data-start="200" data-end="312"&gt; &lt;strong data-start="200" data-end="312"&gt;Мангал барбекю Daddy Smoke на 12 шампурів з колесами та термометром — мобільність і контроль у кожній деталі&lt;/strong&gt; &lt;/p&gt; &lt;p data-start="314" data-end="540"&gt;Мангал барбекю від Daddy Smoke на 12 шампурів — це ідеальне рішення для тих, хто шукає надійний, функціональний і довговічний гриль. Оновлена модель отримала ще більше зручності у використанні та контролю процесу приготування.&lt;/p&gt; &lt;p data-start="542" data-end="819"&gt;Мангал виготовлений зі стійкої до корозії та високих температур сталі товщиною 5 мм, має якісні зварювальні шви та цільно-гнуту конструкцію чаші. Кришка обладнана шибером для регулювання тяги, а вбудований термометр дозволяє точно контролювати температуру під час приготування.&lt;/p&gt; &lt;p data-start="821" data-end="966"&gt;Покриття виконане термо- та зносостійкою фарбою «Thermodur 600-ASS BBQ», що забезпечує довгий термін служби навіть при інтенсивному використанні.&lt;/p&gt; &lt;p data-start="968" data-end="1023"&gt;Головна перевага цієї моделі — мобільність і зручність:&lt;/p&gt; &lt;ul data-start="1024" data-end="1246"&gt; &lt;li data-section-id="fzov5j" data-start="1024" data-end="1088"&gt; надійні колеса дозволяють легко переміщати мангал по ділянці &lt;/li&gt; &lt;li data-section-id="yj2s50" data-start="1089" data-end="1160"&gt; зручна ручка на боковій полиці забезпечує комфортне транспортування &lt;/li&gt; &lt;li data-section-id="xvouio" data-start="1161" data-end="1246"&gt; дві бокові полиці та нижня полиця додають місце для зберігання всього необхідного &lt;/li&gt; &lt;/ul&gt; &lt;p data-start="1248" data-end="1460"&gt;Мангали Daddy Smoke активно використовуються у закладах громадського харчування протягом 3–5 років із щоденним навантаженням понад 10 кг продуктів. Це означає, що ви отримуєте гриль, який служитиме не один сезон.&lt;/p&gt; &lt;p data-start="1462" data-end="1590"&gt;Мангал постачається у розібраному вигляді. У комплекті є всі необхідні деталі, інструменти та інструкція для швидкого складання.&lt;/p&gt; &lt;p&gt;        &lt;/p&gt; &lt;p data-start="1592" data-end="1666"&gt; &lt;strong data-start="1592" data-end="1666"&gt;Обирайте практичність, довговічність і комфорт — обирайте Daddy Smoke.&lt;/strong&gt; &lt;/p&gt;</description>
+<quantity_in_stock>6</quantity_in_stock>
+<param name="Місткість">12 шампурів</param>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">1180х415х950 мм</param>
+<param name="Вага">40 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Розмір робочої поверхні гриля, мм">655х340</param>
+<param name="Тип мангалу">стаціонарний</param>
+<param name="Товщина сталі">5 мм</param>
+<param name="Комплектація">мангал, полиця для інвентарю, 2 бічні полиці, решітка гриль, колеса, термометр</param></offer>
+<offer id="518" available="true" in_stock="true" selling_type="r">
+<name>Мангал барбекю Daddy Smoke на 16 шампурів з колесами та термометром</name>
+<vendorCode>300101991</vendorCode>
+<url>https://daddysmoke.com.ua/grili-so-stali-5-mm/mangal-barbekju-daddy-smoke-na-16-shampurov-s-kolesami-i-termometrom</url>
+<currencyId>UAH</currencyId>
+<categoryId>100059</categoryId>
+<price>11800</price>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/16shamp/1.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/16shamp/2.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/16shamp/5.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/16shamp/4.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/16shamp/3.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/12shamp/13.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/12shamp/14.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/12shamp/18.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/12shamp/17.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/12shamp/11.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p data-start="200" data-end="312"&gt; &lt;strong data-start="200" data-end="312"&gt;Мангал барбекю Daddy Smoke на 16 шампурів з колесами та термометром — мобільність і контроль у кожній деталі&lt;/strong&gt; &lt;/p&gt; &lt;p data-start="314" data-end="540"&gt;Мангал барбекю від Daddy Smoke на 16 шампурів — це ідеальне рішення для тих, хто шукає надійний, функціональний і довговічний гриль. Оновлена модель отримала ще більше зручності у використанні та контролю процесу приготування.&lt;/p&gt; &lt;p data-start="542" data-end="819"&gt;Мангал виготовлений зі стійкої до корозії та високих температур сталі товщиною 5 мм, має якісні зварювальні шви та цільно-гнуту конструкцію чаші. Кришка обладнана шибером для регулювання тяги, а вбудований термометр дозволяє точно контролювати температуру під час приготування.&lt;/p&gt; &lt;p data-start="821" data-end="966"&gt;Покриття виконане термо- та зносостійкою фарбою «Thermodur 600-ASS BBQ», що забезпечує довгий термін служби навіть при інтенсивному використанні.&lt;/p&gt; &lt;p data-start="968" data-end="1023"&gt;Головна перевага цієї моделі — мобільність і зручність:&lt;/p&gt; &lt;ul data-start="1024" data-end="1246"&gt; &lt;li data-section-id="fzov5j" data-start="1024" data-end="1088"&gt; надійні колеса дозволяють легко переміщати мангал по ділянці &lt;/li&gt; &lt;li data-section-id="yj2s50" data-start="1089" data-end="1160"&gt; зручна ручка на боковій полиці забезпечує комфортне транспортування &lt;/li&gt; &lt;li data-section-id="xvouio" data-start="1161" data-end="1246"&gt; дві бокові полиці та нижня полиця додають місце для зберігання всього необхідного &lt;/li&gt; &lt;/ul&gt; &lt;p data-start="1248" data-end="1460"&gt;Мангали Daddy Smoke активно використовуються у закладах громадського харчування протягом 3–5 років із щоденним навантаженням понад 10 кг продуктів. Це означає, що ви отримуєте гриль, який служитиме не один сезон.&lt;/p&gt; &lt;p data-start="1462" data-end="1590"&gt;Мангал постачається у розібраному вигляді. У комплекті є всі необхідні деталі, інструменти та інструкція для швидкого складання.&lt;/p&gt; &lt;p&gt;        &lt;/p&gt; &lt;p data-start="1592" data-end="1666"&gt; &lt;strong data-start="1592" data-end="1666"&gt;Обирайте практичність, довговічність і комфорт — обирайте Daddy Smoke.&lt;/strong&gt; &lt;/p&gt;</description>
+<quantity_in_stock>9</quantity_in_stock>
+<param name="Місткість">16 шампурів</param>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">1445х415х950 мм</param>
+<param name="Вага">50 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Розмір робочої поверхні гриля, мм">920х340</param>
+<param name="Тип мангалу">стаціонарний</param>
+<param name="Товщина сталі">5 мм</param>
+<param name="Комплектація">мангал, полиця для інвентарю, 2 бічні полиці, решітка гриль, колеса, термометр</param></offer>
+<offer id="519" available="true" in_stock="true" selling_type="r">
+<name>Піч-барбекю Daddy Smoke на 12 шампурів з колесами та термометром</name>
+<vendorCode>300102011</vendorCode>
+<url>https://daddysmoke.com.ua/grili-so-stali-5-mm/pech-barbekju-daddy-smoke-na-12-shampurov-s-kolesami-i-termometrom</url>
+<currencyId>UAH</currencyId>
+<categoryId>100064</categoryId>
+<price>17900</price>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/z_pichkoi/1.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/z_pichkoi/2.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/z_pichkoi/7.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/z_pichkoi/3.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/z_pichkoi/6.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/12shamp/13.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/12shamp/14.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/z_pichkoi/5.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/z_pichkoi/4.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/12shamp/11.jpg</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p data-start="129" data-end="250"&gt; &lt;strong data-start="129" data-end="250"&gt;Піч-барбекю Daddy Smoke на 12 шампурів з термометром, колесами та ручкою — максимум функціональності в одному рішенні&lt;/strong&gt; &lt;/p&gt; &lt;p data-start="252" data-end="459"&gt;Піч-барбекю від Daddy Smoke на 12 шампурів — це універсальне рішення, яке поєднує в собі піч під казан, мангал і барбекю. Оновлена модель отримала ще більше зручності у використанні та контролю приготування.&lt;/p&gt; &lt;p data-start="461" data-end="548"&gt;Мангали Daddy Smoke — це серійне виробництво з продуманими конструкторськими рішеннями.&lt;/p&gt; &lt;p data-start="550" data-end="758"&gt;Піч-барбекю виготовлена зі стійкої до корозії та високих температур сталі товщиною 5 мм, має якісні зварювальні шви. Чаша мангалу та піч мають цільно-гнуту конструкцію, що забезпечує міцність і довговічність.&lt;/p&gt; &lt;p data-start="760" data-end="899"&gt;Кришка мангалу обладнана шибером для регулювання тяги, а вбудований термометр дозволяє точно контролювати температуру під час приготування.&lt;/p&gt; &lt;p data-start="901" data-end="1143"&gt;Піч оснащена системою AIR-control, має знімний зольник та два кільця під казан різного діаметру. Покриття виконане термо- та зносостійкою фарбою «Thermodur 600-ASS BBQ», що гарантує тривалий термін служби навіть при інтенсивному використанні.&lt;/p&gt; &lt;p data-start="1145" data-end="1195"&gt;Оновлена модель стала ще зручнішою у використанні:&lt;/p&gt; &lt;ul data-start="1196" data-end="1408"&gt; &lt;li data-section-id="13svcc1" data-start="1196" data-end="1257"&gt; колеса дозволяють легко переміщати піч-барбекю по ділянці &lt;/li&gt; &lt;li data-section-id="wzzmdm" data-start="1258" data-end="1322"&gt; ручка на боковій полиці забезпечує комфортне транспортування &lt;/li&gt; &lt;li data-section-id="xvouio" data-start="1323" data-end="1408"&gt; дві бокові полиці та нижня полиця додають місце для зберігання всього необхідного &lt;/li&gt; &lt;/ul&gt; &lt;p data-start="1410" data-end="1611"&gt;Піч розрахована під казан, вок або посуд із пласким дном. Внутрішній діаметр кілець — 290 та 340 мм. Завдяки системі AIR-control ви можете легко регулювати температуру та готувати широкий спектр страв.&lt;/p&gt; &lt;p data-start="1613" data-end="1808"&gt;Мангали Daddy Smoke активно використовуються у закладах громадського харчування протягом 3–5 років із щоденним навантаженням понад 10 кг продуктів, що підтверджує їхню надійність і довговічність.&lt;/p&gt; &lt;p data-start="1810" data-end="1943"&gt;Піч-барбекю постачається у розібраному вигляді. У комплекті є всі необхідні деталі, інструменти та інструкція для швидкого складання.&lt;/p&gt; &lt;p data-start="200" data-end="312"&gt;           &lt;/p&gt; &lt;p data-start="1945" data-end="2021"&gt; &lt;strong data-start="1945" data-end="2021"&gt;Обирайте універсальність, мобільність і контроль — обирайте Daddy Smoke.&lt;/strong&gt; &lt;/p&gt;</description>
+<quantity_in_stock>8</quantity_in_stock>
+<param name="Місткість">12 шампурів</param>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">1350х560х950 мм</param>
+<param name="Вага">83 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Розмір робочої поверхні гриля, мм">655х355</param>
+<param name="Тип мангалу">стаціонарний</param>
+<param name="Товщина сталі">5 мм</param>
+<param name="Комплектація">мангал, полиця для інвентарю, 2 бічні полиці, решітка гриль, піч, димохід, колеса, термометр</param></offer>
+<offer id="525" available="true" in_stock="true" selling_type="r">
+<name>Решітка-гриль DADDY SMOKE для мангалів з сталі 5 мм</name>
+<vendorCode>300102111</vendorCode>
+<url>https://daddysmoke.com.ua/aksesuari/reshjotka-gril-daddy-smoke-dlja-mangalov-iz-stali-5-mm</url>
+<currencyId>UAH</currencyId>
+<categoryId>100059</categoryId>
+<price>650</price>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/reshitka/11.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/5mm/reshitka/22.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/product/5%20mm_16/1%20%281%29.png</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p data-start="20" data-end="291"&gt;Міцна решітка-гриль для мангалів дозволяє готувати м’ясо, рибу та овочі з ідеальним прожарюванням та апетитними смужками грилю. Завдяки матеріалам і конструкції виріб витримує високі температури, не деформується та служить довгі роки навіть при інтенсивному використанні.&lt;/p&gt; &lt;p&gt; &lt;/p&gt; &lt;p data-start="293" data-end="526"&gt;Решітка забезпечує рівномірний розподіл жару, зберігаючи соковитість продуктів і насичений смак страв. Легко встановлюється на стаціонарні мангали DADDY SMOKE зі сталі 5 мм та підходить для щоденного використання на відкритому вогні.&lt;/p&gt;</description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Розміри (ДхШхВ), мм">350х330х5</param>
+<param name="Вага">1,8 кг</param></offer>
+<offer id="526" available="true" in_stock="true" selling_type="r">
+<name>Розкладний мангал Daddy Smoke на 8 шампурів</name>
+<vendorCode>300102112</vendorCode>
+<url>https://daddysmoke.com.ua/mangali/skladnoj-mangal-daddy-smoke-na-8-shamurov</url>
+<currencyId>UAH</currencyId>
+<categoryId>100059</categoryId>
+<price>1830</price>
+<picture>https://daddysmoke.com.ua/image/catalog/Rozrladni/8shamp/52.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Rozrladni/8shamp/11.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Rozrladni/8shamp/22.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Rozrladni/8shamp/12.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Rozrladni/8shamp/14.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Rozrladni/8shamp/3.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Rozrladni/8shamp/4.jpg</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Rozrladni/8shamp/6.png</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p class="isSelectedEnd"&gt;Розкладний мангал на 8 шампурів від Daddy Smoke — компактне та надійне рішення для відпочинку на природі, дачі або заміського будинку. Завдяки продуманій конструкції мангал легко транспортується, швидко складається та не займає багато місця під час зберігання.&lt;/p&gt; &lt;p class="isSelectedEnd"&gt;Мангал розрахований на одночасне використання 8 шампурів та оснащений спеціальними пазами для їх зручної фіксації. Це дозволяє комфортно готувати улюблені страви та легко контролювати процес смаження.&lt;/p&gt; &lt;p class="isSelectedEnd"&gt;Мангали Daddy Smoke — це серійне виробництво з продуманими конструкторськими рішеннями та якісними матеріалами.&lt;/p&gt; &lt;p class="isSelectedEnd"&gt;Мангал виготовлений зі сталі товщиною 2 мм та посилений ребрами жорсткості, що забезпечують міцність конструкції та стійкість до деформації під впливом високих температур. Для захисту металу використовується австрійська жаростійка фарба, яка зберігає зовнішній вигляд виробу навіть після тривалого використання.&lt;/p&gt; &lt;p class="isSelectedEnd"&gt;Однією з головних переваг моделі є швидке складання — мангал повністю готовий до роботи всього за 60 секунд. У комплекті також передбачена зручна підставка для посуду, яка стане у пригоді під час приготування їжі на відкритому вогні.&lt;/p&gt; &lt;p class="isSelectedEnd"&gt;Комплектація включає розкладну жаровню, дві ніжки, підставку для посуду та паспорт виробу.&lt;/p&gt; &lt;p class="isSelectedEnd"&gt;Габаритні розміри мангала становлять 520×330×500 мм, а вага — 8 кг, що робить його оптимальним вибором для тих, хто цінує мобільність, надійність та комфорт у використанні.&lt;/p&gt; &lt;p&gt;Обирайте якість та довговічність — обирайте мангали Daddy Smoke!&lt;/p&gt;</description>
+<quantity_in_stock>98</quantity_in_stock>
+<param name="Місткість">8 шампурів</param>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">520х330х500</param>
+<param name="Матеріал">Сталь</param>
+<param name="Вага">8 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Тип мангалу">Розкладний</param>
+<param name="Товщина сталі">2 мм</param></offer>
+<offer id="527" available="true" in_stock="true" selling_type="r">
+<name>Розкладний мангал Daddy Smoke на 6 шампурів</name>
+<vendorCode>300102113</vendorCode>
+<url>https://daddysmoke.com.ua/mangali/skladnoj-mangal-daddy-smoke-na-6-shamurov</url>
+<currencyId>UAH</currencyId>
+<categoryId>100059</categoryId>
+<price>1570</price>
+<picture>https://daddysmoke.com.ua/image/catalog/Rozrladni/6shamp/77.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Rozrladni/6shamp/11.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Rozrladni/6shamp/22.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Rozrladni/8shamp/12.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Rozrladni/6shamp/14.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Rozrladni/6shamp/6.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Rozrladni/6shamp/3.png</picture>
+<picture>https://daddysmoke.com.ua/image/catalog/Rozrladni/6shamp/8.png</picture>
+<vendor>Daddy Smoke</vendor>
+<description>
+&lt;p class="isSelectedEnd"&gt;Розкладний мангал на 8 шампурів від Daddy Smoke — компактне та надійне рішення для відпочинку на природі, дачі або заміського будинку. Завдяки продуманій конструкції мангал легко транспортується, швидко складається та не займає багато місця під час зберігання.&lt;/p&gt; &lt;p class="isSelectedEnd"&gt;Мангал розрахований на одночасне використання 8 шампурів та оснащений спеціальними пазами для їх зручної фіксації. Це дозволяє комфортно готувати улюблені страви та легко контролювати процес смаження.&lt;/p&gt; &lt;p class="isSelectedEnd"&gt;Мангали Daddy Smoke — це серійне виробництво з продуманими конструкторськими рішеннями та якісними матеріалами.&lt;/p&gt; &lt;p class="isSelectedEnd"&gt;Мангал виготовлений зі сталі товщиною 2 мм та посилений ребрами жорсткості, що забезпечують міцність конструкції та стійкість до деформації під впливом високих температур. Для захисту металу використовується австрійська жаростійка фарба, яка зберігає зовнішній вигляд виробу навіть після тривалого використання.&lt;/p&gt; &lt;p class="isSelectedEnd"&gt;Однією з головних переваг моделі є швидке складання — мангал повністю готовий до роботи всього за 60 секунд. У комплекті також передбачена зручна підставка для посуду, яка стане у пригоді під час приготування їжі на відкритому вогні.&lt;/p&gt; &lt;p class="isSelectedEnd"&gt;Комплектація включає розкладну жаровню, дві ніжки, підставку для посуду та паспорт виробу.&lt;/p&gt; &lt;p class="isSelectedEnd"&gt;Габаритні розміри мангала становлять 400×330×380 мм, а вага — 6 кг, що робить його оптимальним вибором для тих, хто цінує мобільність, надійність та комфорт у використанні.&lt;/p&gt; &lt;p&gt;Обирайте якість та довговічність — обирайте мангали Daddy Smoke!&lt;/p&gt;</description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Місткість">6 шампурів</param>
+<param name="Покриття">THERMODUR 600-ASS BBQ</param>
+<param name="Розміри (ДхШхВ), мм">400×330×380</param>
+<param name="Матеріал">Сталь</param>
+<param name="Вага">6 кг</param>
+<param name="Гарантія">12 місяців</param>
+<param name="Тип мангалу">Розкладний</param>
+<param name="Товщина сталі">2 мм</param></offer></offers></shop></yml_catalog>
